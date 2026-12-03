@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infográfico — Como Este Painel Foi Criado (Arquitetura Agêntica • MIDR 2026)</title>
+  <style>
+    :root {
+      --navy-950: #081226;
+      --navy-900: #0f172a;
+      --navy-800: #1e293b;
+      --navy-700: #334155;
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --blue: #0284c7;
+      --blue-soft: #e0f2fe;
+      --emerald: #059669;
+      --emerald-soft: #d1fae5;
+      --amber: #d97706;
+      --amber-soft: #fef3c7;
+      --purple: #7c3aed;
+      --purple-soft: #ede9fe;
+      --radius: 14px;
+      --shadow: 0 4px 14px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-800) 65%, #0c4a6e 100%);
+      color: #fff;
+      padding: 36px 24px 32px;
+      border-bottom: 4px solid #10b981;
+    }
+
+    .hero-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      background: rgba(16, 185, 129, 0.18);
+      color: #6ee7b7;
+      border: 1px solid rgba(110, 231, 183, 0.35);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.45rem, 2.5vw, 2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      margin: 0;
+      max-width: 740px;
+      color: #cbd5e1;
+      font-size: 0.96rem;
+    }
+
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #10b981;
+      color: #052e16;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      padding: 11px 18px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .btn-back:hover {
+      background: #34d399;
+      transform: translateY(-1px);
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 20px 56px;
+    }
+
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--navy-900);
+    }
+
+    .section-head span {
+      font-size: 0.84rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* Agentic Architecture Diagram */
+    .arch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin-top: 12px;
+    }
+
+    .agent-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      background: var(--surface-alt);
+      position: relative;
+    }
+
+    .agent-card.coord { border-top: 4px solid var(--blue); }
+    .agent-card.audit { border-top: 4px solid var(--purple); }
+    .agent-card.design { border-top: 4px solid var(--emerald); }
+    .agent-card.auto { border-top: 4px solid var(--amber); }
+
+    .agent-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .tag-blue { background: var(--blue-soft); color: #0369a1; }
+    .tag-purple { background: var(--purple-soft); color: #5b21b6; }
+    .tag-emerald { background: var(--emerald-soft); color: #065f46; }
+    .tag-amber { background: var(--amber-soft); color: #92400e; }
+
+    .agent-card h3 {
+      margin: 0 0 6px;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .agent-card p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .agent-card ul {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      font-size: 0.83rem;
+      color: var(--navy-700);
+    }
+
+    /* Timeline Steps */
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .step-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .step-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--navy-900);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .step-box h3 {
+      margin: 4px 0 0;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .step-box p {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .step-pill {
+      margin-top: auto;
+      padding-top: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--blue);
+    }
+
+    /* Findings Strip */
+    .findings-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .finding {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      background: #fff;
+    }
+
+    .finding .k {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .finding .v {
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin: 4px 0;
+      color: var(--navy-900);
+    }
+
+    .finding .d {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .svg-flow {
+      width: 100%;
+      overflow-x: auto;
+      margin-top: 10px;
+    }
+
+    .svg-flow svg {
+      width: 100%;
+      min-width: 760px;
+      height: auto;
+      display: block;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--blue);
+      font-weight: 600;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">Infográfico de Arquitetura &amp; Transparência</div>
+        <h1>Como Este Painel Foi Criado — Da Fonte Oficial SIOP à Publicação Agêntica</h1>
+        <p>Visão completa do fluxo de coleta, auditoria matemática multiagente, tradução em linguagem cidadã, automação diária e publicação aberta no GitHub para os dados de Irrigação (Subfunção 607) do <strong>MIDR — LOA 2026</strong>.</p>
+      </div>
+      <a class="btn-back" href="index.html">← Voltar ao Painel Interativo</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 1. Arquitetura Multiagente -->
+    <section class="section-card">
+      <div class="section-head">
+        <h2>1. Arquitetura Multiagente (Como os Agentes Trabalharam Juntos)</h2>
+        <span>Orquestração com separação de papéis: Coleta • Auditoria • Design • Publicação</span>
+      </div>
+
+      <div class="svg-flow" aria-label="Diagrama do fluxo multiagente">
+        <svg viewBox="0 0 980 185" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+            </marker>
+          </defs>
+          <!-- Box 1: SIOP -->
+          <rect x="10" y="38" width="175" height="105" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+          <text x="97" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">SIOP / Dados Abertos</text>
+          <text x="97" y="86" text-anchor="middle" font-size="11" fill="#475569">Endpoint SPARQL</text>
+          <text x="97" y="103" text-anchor="middle" font-size="11" fill="#475569">LOA 2026 • Subf. 607</text>
+          <text x="97" y="122" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0284c7">391 itens → 29 grupos</text>
+
+          <line x1="185" y1="90" x2="225" y2="90" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+          <!-- Box 2: Coordenador -->
+          <rect x="228" y="25" width="205" height="130" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+          <text x="330" y="52" text-anchor="middle" font-size="11" font-weight="800" fill="#0369a1">AGENTE COORDENADOR</text>
+          <text x="330" y="74" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Extração &amp; Orquestração</text>
+          <text x="330" y="95" text-anchor="middle" font-size="10.5" fill="#334155">• Gera fetch_siop_2026.ps1</text>
+          <text x="330" y="112" text-anchor="middle" font-size="10.5" fill="#334155">• Identifica Órgão 53000 (MIDR)</text>
+          <text x="330" y="129" text-anchor="middle" font-size="10.5" fill="#334155">• Delega auditoria e design</text>
+
+          <!-- Arrows to Subagents -->
+          <line x1="433" y1="62" x2="485" y2="46" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+          <line x1="433" y1="118" x2="485" y2="134" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+          <!-- Box 3: Subagente Auditor -->
+          <rect x="488" y="8" width="225" height="78" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+          <text x="600" y="30" text-anchor="middle" font-size="10.5" font-weight="800" fill="#5b21b6">SUBAGENTE AUDITOR</text>
+          <text x="600" y="49" text-anchor="middle" font-size="10.5" fill="#1e293b">Confere somas, ADCT Art. 42 e</text>
+          <text x="600" y="65" text-anchor="middle" font-size="10.5" fill="#1e293b">corrige precisão para [decimal]</text>
+
+          <!-- Box 4: Subagente Designer -->
+          <rect x="488" y="98" width="225" height="78" rx="12" fill="#d1fae5" stroke="#059669" stroke-width="1.8"/>
+          <text x="600" y="120" text-anchor="middle" font-size="10.5" font-weight="800" fill="#065f46">SUBAGENTE DESIGNER</text>
+          <text x="600" y="139" text-anchor="middle" font-size="10.5" fill="#1e293b">UX para leigos, identidade MIDR,</text>
+          <text x="600" y="155" text-anchor="middle" font-size="10.5" fill="#1e293b">gráficos SVG e README.md</text>
+
+          <!-- Arrows to Publish -->
+          <line x1="713" y1="46" x2="762" y2="74" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+          <line x1="713" y1="134" x2="762" y2="106" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+          <!-- Box 5: Publicação & Automação -->
+          <rect x="765" y="30" width="205" height="120" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+          <text x="867" y="55" text-anchor="middle" font-size="10.5" font-weight="800" fill="#92400e">PUBLICAÇÃO &amp; CRON</text>
+          <text x="867" y="77" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">GitHub Pages + Rotina 09h</text>
+          <text x="867" y="98" text-anchor="middle" font-size="10.5" fill="#334155">• Repositório público GitHub</text>
+          <text x="867" y="115" text-anchor="middle" font-size="10.5" fill="#334155">• Painel web aberto ao cidadão</text>
+          <text x="867" y="132" text-anchor="middle" font-size="10.5" fill="#334155">• Coleta diária às 09:00</text>
+        </svg>
+      </div>
+
+      <div class="arch-grid">
+        <div class="agent-card coord">
+          <span class="agent-tag tag-blue">Agente Coordenador</span>
+          <h3>Extração &amp; Orquestração</h3>
+          <p>Mapeou o esquema RDF do SIOP para 2026, construiu o extrator PowerShell sem dependências externas e coordenou os subagentes.</p>
+          <ul>
+            <li>Consulta SPARQL direta em <code>orcamento.dados.gov.br/2026/</code></li>
+            <li>Classificação automática por localizador IBGE/SIOP</li>
+          </ul>
+        </div>
+
+        <div class="agent-card audit">
+          <span class="agent-tag tag-purple">Subagente Auditor</span>
+          <h3>Checagem Matemática &amp; Legal</h3>
+          <p>Auditou os 29 registros agrupados em 7 métricas, validando todas as regras do Art. 42 do ADCT (EC 89/2015).</p>
+          <ul>
+            <li>Detectou divergência de R$ 0,01 por ponto flutuante e motivou ajuste para <code>[decimal]</code></li>
+            <li>Explicou a queda entre Autógrafo (50% NE) e LOA Inicial (22,94% NE)</li>
+          </ul>
+        </div>
+
+        <div class="agent-card design">
+          <span class="agent-tag tag-emerald">Subagente Designer</span>
+          <h3>Comunicação Cidadã</h3>
+          <p>Traduziu conceitos técnicos do orçamento para linguagem acessível a leigos, deixando explícito o escopo do MIDR.</p>
+          <ul>
+            <li>Resumo Executivo direto + Glossário em 1 minuto</li>
+            <li>HTML autônomo sem CDN externa</li>
+          </ul>
+        </div>
+
+        <div class="agent-card auto">
+          <span class="agent-tag tag-amber">Automação &amp; Publicação</span>
+          <h3>Rotina Diária &amp; GitHub Pages</h3>
+          <p>Configurou a automação local diária às 09:00 (<code>America/Sao_Paulo</code>) e publicou o painel e os dados abertos no GitHub.</p>
+          <ul>
+            <li>Série histórica em <code>historico_atualizacoes.csv</code></li>
+            <li>Publicação pública em GitHub Pages (HTTPS)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Passo a Passo do Processo -->
+    <section class="section-card">
+      <div class="section-head">
+        <h2>2. Passo a Passo do Processo de Construção</h2>
+        <span>Da pergunta inicial até a entrega pública</span>
+      </div>
+      <div class="timeline">
+        <div class="step-box">
+          <span class="step-num">1</span>
+          <h3>Mapeamento da Fonte Oficial</h3>
+          <p>Conexão ao endpoint SPARQL oficial do SIOP para o exercício de 2026, filtrando a Subfunção <strong>607 (Irrigação)</strong> e identificando todas as 4 UOs do <strong>MIDR (Órgão 53000)</strong>.</p>
+          <span class="step-pill">391 itens de despesa → 29 grupos</span>
+        </div>
+        <div class="step-box">
+          <span class="step-num">2</span>
+          <h3>Verificação Constitucional</h3>
+          <p>Aplicação das regras do <strong>Art. 42 do ADCT</strong> (50% Nordeste e 20% Centro-Oeste) sobre 4 bases: LOA Inicial, Atualizada, Empenhado e Pago, com ou sem parcela Nacional.</p>
+          <span class="step-pill">Auditoria cruzada com precisão decimal</span>
+        </div>
+        <div class="step-box">
+          <span class="step-num">3</span>
+          <h3>Design Acessível para Leigos</h3>
+          <p>Criação de interface limpa com explicação clara de termos orçamentários, destaque da identidade MIDR e transparência sobre os limites da classificação funcional.</p>
+          <span class="step-pill">Zero dependências externas</span>
+        </div>
+        <div class="step-box">
+          <span class="step-num">4</span>
+          <h3>Automação &amp; Publicação</h3>
+          <p>Agendamento diário às 09:00 no computador local e publicação pública via GitHub CLI + GitHub Pages para acesso por qualquer cidadão.</p>
+          <span class="step-pill">Consulta pública via web</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Principais Achados -->
+    <section class="section-card">
+      <div class="section-head">
+        <h2>3. Principais Achados da Auditoria (LOA 2026 — MIDR)</h2>
+        <span>Dados extraídos em 03/12/2026</span>
+      </div>
+      <div class="findings-grid">
+        <div class="finding">
+          <div class="k">Escopo Institucional</div>
+          <div class="v">100% MIDR</div>
+          <div class="d">Todas as UOs da Subfunção 607 em 2026 pertencem ao Órgão 53000 (MIDR, CODEVASF, DNOCS e SUDECO).</div>
+        </div>
+        <div class="finding">
+          <div class="k">LOA 2026 (Dotação Inicial)</div>
+          <div class="v">R$ 56,31 mi</div>
+          <div class="d">Nordeste iniciou com <strong>22,94%</strong> (abaixo de 50%) e Centro-Oeste com <strong>30,82%</strong> (acima de 20%).</div>
+        </div>
+        <div class="finding">
+          <div class="k">Dotação Atualizada (Lei+Créd.)</div>
+          <div class="v">R$ 164,48 mi</div>
+          <div class="d">Com créditos adicionais, Nordeste subiu para <strong>65,41%</strong> e Centro-Oeste ficou em exatos <strong>20,00%</strong>.</div>
+        </div>
+        <div class="finding">
+          <div class="k">Execução Financeira (Pago)</div>
+          <div class="v">R$ 76,26 mi</div>
+          <div class="d">Nordeste concentra <strong>88,74%</strong> do total pago, enquanto o Centro-Oeste registra <strong>0,71%</strong> pago até 03/12/2026.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Painel Público de Irrigação (Subfunção 607 — MIDR / LOA 2026) •
+    <a href="index.html">Acessar o Painel Interativo</a> •
+    <a href="https://github.com/welles-abreu/painel-irrigacao-midr-2026" target="_blank" rel="noopener">Repositório no GitHub</a>
+  </footer>
+</body>
+</html>

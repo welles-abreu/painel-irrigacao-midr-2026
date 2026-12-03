@@ -1,0 +1,1239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel de Irrigação 2026 — Dados do MIDR (Órgão 53000) • Subfunção 607</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --navy-900: #0a192f;
+      --navy-800: #112a4a;
+      --navy-700: #1d3f6e;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-soft: #64748b;
+      --border: #dce4ef;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --primary-border: #bfdbfe;
+      --ok: #15803d;
+      --ok-bg: #ecfdf5;
+      --ok-border: #86efac;
+      --warn: #b45309;
+      --warn-bg: #fffbeb;
+      --warn-border: #fde68a;
+      --fail: #b91c1c;
+      --fail-bg: #fef2f2;
+      --fail-border: #fecaca;
+      --ne-color: #0284c7;
+      --co-color: #059669;
+      --nac-color: #64748b;
+      --other-color: #6366f1;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Institutional Header */
+    header {
+      background: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-800) 60%, var(--navy-700) 100%);
+      color: #ffffff;
+      padding: 24px 24px 26px;
+      border-bottom: 4px solid #10b981;
+    }
+
+    .header-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+    }
+
+    .org-banner {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      color: #a7f3d0;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 18px;
+    }
+
+    .header-title h1 {
+      margin: 0;
+      font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .header-title p {
+      margin: 8px 0 0;
+      font-size: 0.96rem;
+      color: #dbeafe;
+      max-width: 780px;
+    }
+
+    .header-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.79rem;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.1);
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .uos-strip {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: #cbd5e1;
+    }
+
+    .uo-chip {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #f8fafc;
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.78rem;
+    }
+
+    .container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 24px 20px 40px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Executive Summary */
+    .exec-card {
+      background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+      border: 1px solid var(--primary-border);
+      border-left: 5px solid var(--navy-700);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+
+    .exec-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .exec-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--navy-700);
+    }
+
+    .exec-question {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--navy-900);
+    }
+
+    .exec-answer {
+      margin: 0 0 14px;
+      font-size: 0.96rem;
+      color: var(--text);
+    }
+
+    .trajectory-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .traj-step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .traj-step-title {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-soft);
+    }
+
+    .traj-step-val {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      margin: 3px 0 6px;
+    }
+
+    .traj-step-desc {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .transparency-alert {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: #78350f;
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 0.84rem;
+    }
+
+    .transparency-alert svg {
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: var(--warn);
+    }
+
+    /* Quick Guide (1-minute glossary) */
+    details.guide-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 20px;
+      overflow: hidden;
+    }
+
+    details.guide-box summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--navy-800);
+      background: var(--surface);
+      user-select: none;
+    }
+
+    details.guide-box summary::-webkit-details-marker { display: none; }
+
+    details.guide-box summary:hover {
+      background: var(--surface-alt);
+    }
+
+    .guide-summary-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .guide-chevron {
+      transition: transform 0.2s ease;
+      color: var(--text-soft);
+    }
+
+    details.guide-box[open] .guide-chevron {
+      transform: rotate(180deg);
+    }
+
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      padding: 4px 20px 20px;
+      border-top: 1px solid var(--border);
+      background: var(--surface-alt);
+    }
+
+    .guide-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-top: 12px;
+    }
+
+    .guide-item h4 {
+      margin: 0 0 5px;
+      font-size: 0.88rem;
+      color: var(--navy-800);
+    }
+
+    .guide-item p {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* Interactive Controls */
+    .controls-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .control-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .control-label {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--text-soft);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-right: 4px;
+    }
+
+    .seg-btn {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text-muted);
+      padding: 8px 13px;
+      border-radius: 9px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .seg-btn:hover {
+      border-color: var(--navy-700);
+      color: var(--navy-800);
+      background: #f1f5f9;
+    }
+
+    .seg-btn.active {
+      background: var(--navy-800);
+      color: #ffffff;
+      border-color: var(--navy-800);
+      box-shadow: 0 2px 6px rgba(17, 42, 74, 0.2);
+    }
+
+    /* KPIs */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .kpi-label {
+      font-size: 0.77rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-soft);
+    }
+
+    .kpi-value {
+      font-size: 1.55rem;
+      font-weight: 800;
+      margin: 6px 0 4px;
+      color: var(--navy-900);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .kpi-sub {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+    }
+
+    .section-title {
+      font-size: 1.06rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      margin: 0 0 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .section-title-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Badges */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+    }
+
+    .badge-ok { background: var(--ok-bg); color: var(--ok); border: 1px solid var(--ok-border); }
+    .badge-warn { background: var(--warn-bg); color: var(--warn); border: 1px solid var(--warn-border); }
+    .badge-fail { background: var(--fail-bg); color: var(--fail); border: 1px solid var(--fail-border); }
+    .badge-info { background: var(--primary-soft); color: #1e40af; border: 1px solid var(--primary-border); }
+
+    /* ADCT Cards & Gauges */
+    .adct-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .adct-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+
+    .gauge-wrap {
+      margin: 28px 0 12px;
+      position: relative;
+      height: 24px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: visible;
+    }
+
+    .gauge-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    .gauge-marker {
+      position: absolute;
+      top: -6px;
+      bottom: -6px;
+      width: 3px;
+      background: var(--navy-900);
+      border-radius: 2px;
+      z-index: 2;
+    }
+
+    .gauge-marker-label {
+      position: absolute;
+      top: -22px;
+      transform: translateX(-50%);
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      white-space: nowrap;
+    }
+
+    .comparison-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 0.87rem;
+    }
+
+    .comparison-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .comp-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 11px 13px;
+    }
+
+    /* Charts */
+    .charts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      gap: 18px;
+      margin-bottom: 20px;
+    }
+
+    .bar-row { margin-bottom: 13px; }
+    .bar-row:last-child { margin-bottom: 0; }
+
+    .bar-row-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 0.84rem;
+      margin-bottom: 5px;
+      gap: 10px;
+    }
+
+    .bar-track {
+      height: 12px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    /* Table & Filters */
+    .filters-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .filters-row input,
+    .filters-row select {
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      font-size: 0.86rem;
+      background: #ffffff;
+      color: var(--text);
+    }
+
+    .filters-row input:focus,
+    .filters-row select:focus {
+      outline: 2px solid var(--primary-border);
+      border-color: var(--primary);
+    }
+
+    .filters-row input { flex: 1 1 260px; }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.83rem;
+      min-width: 960px;
+    }
+
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-alt);
+      font-weight: 700;
+      color: var(--text-muted);
+      position: sticky;
+      top: 0;
+    }
+
+    th.num, td.num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    tbody tr:hover td { background: #f8fafc; }
+
+    tfoot td {
+      background: #eef2f7;
+      font-weight: 800;
+      border-top: 2px solid #cbd5e1;
+      color: var(--navy-900);
+    }
+
+    .footnote {
+      margin-top: 14px;
+      font-size: 0.81rem;
+      color: var(--text-muted);
+    }
+
+    /* Institutional Footer */
+    footer {
+      background: var(--navy-900);
+      color: #cbd5e1;
+      padding: 26px 24px;
+      border-top: 3px solid #10b981;
+      font-size: 0.84rem;
+    }
+
+    .footer-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .footer-inner h4 {
+      margin: 0 0 8px;
+      color: #ffffff;
+      font-size: 0.92rem;
+    }
+
+    .footer-inner p {
+      margin: 0 0 6px;
+      line-height: 1.5;
+    }
+
+    .footer-inner code {
+      background: rgba(255, 255, 255, 0.12);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      color: #e2e8f0;
+    }
+
+    @media (max-width: 680px) {
+      header { padding: 18px 16px 20px; }
+      .container { padding: 16px 14px 32px; }
+      .charts-grid, .adct-grid { grid-template-columns: 1fr; }
+      .controls-bar { padding: 12px 14px; }
+      .seg-btn { font-size: 0.8rem; padding: 7px 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="org-banner">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/><path d="M9 18v.01"/>
+        </svg>
+        Painel com Dados do MIDR — Ministério da Integração e do Desenvolvimento Regional (Órgão 53000)
+      </div>
+
+      <div class="header-top">
+        <div class="header-title">
+          <h1>Orçamento de Irrigação 2026 — Subfunção 607</h1>
+          <p>Acompanhamento cidadão dos recursos do MIDR e de suas entidades vinculadas na LOA 2026, com verificação dos mínimos constitucionais regionais (Art. 42 do ADCT).</p>
+        </div>
+        <div class="header-meta">
+          <span class="pill" id="pill-updated">Atualizado em: --</span>
+          <span class="pill">Fonte: SIOP / Dados Abertos (SPARQL)</span>
+          <span class="pill">Automação: Diária às 09:00</span>
+        </div>
+      </div>
+
+      <div class="uos-strip">
+        <strong>100% da Subfunção 607 (Irrigação) em 2026 está sob o MIDR (Órgão 53000):</strong>
+        <span class="uo-chip">53101 • MIDR Administração Direta</span>
+        <span class="uo-chip">53201 • CODEVASF</span>
+        <span class="uo-chip">53204 • DNOCS</span>
+        <span class="uo-chip">53207 • SUDECO</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Resumo Executivo em Linguagem Simples -->
+    <section class="exec-card" id="exec-summary" aria-label="Resumo Executivo em Linguagem Simples"></section>
+
+    <!-- Guia Rápido Colapsável -->
+    <details class="guide-box">
+      <summary>
+        <span class="guide-summary-left">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/>
+          </svg>
+          Entenda os termos em 1 minuto (sem jargões)
+        </span>
+        <svg class="guide-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </summary>
+      <div class="guide-grid">
+        <div class="guide-item">
+          <h4>1. LOA Inicial</h4>
+          <p>É o orçamento aprovado no início do ano na Lei Orçamentária Anual (LOA). Mostra quanto foi previsto originalmente após a sanção da lei.</p>
+        </div>
+        <div class="guide-item">
+          <h4>2. Dotação Atualizada</h4>
+          <p>É o orçamento corrigido ao longo do ano, somando a LOA Inicial com créditos adicionais e remanejamentos aprovados posteriormente.</p>
+        </div>
+        <div class="guide-item">
+          <h4>3. Empenhado</h4>
+          <p>É o valor já reservado no orçamento para pagar contratos, convênios ou obras específicas. Ainda não significa dinheiro na conta.</p>
+        </div>
+        <div class="guide-item">
+          <h4>4. Pago</h4>
+          <p>É o dinheiro efetivamente desembolsado e transferido pelo governo após a entrega do serviço, obra ou etapa contratada.</p>
+        </div>
+        <div class="guide-item">
+          <h4>5. Regra do Art. 42 do ADCT</h4>
+          <p>Regra da Constituição (EC 89/2015, vigente até 05/10/2028) que obriga aplicar ao menos <strong>50%</strong> dos recursos de irrigação no <strong>Nordeste</strong> e <strong>20%</strong> no <strong>Centro-Oeste</strong>.</p>
+        </div>
+      </div>
+    </details>
+
+    <!-- Controles Interativos -->
+    <section class="controls-bar" aria-label="Filtros de visualização">
+      <div class="control-group" id="metric-selector">
+        <span class="control-label">Base de Cálculo:</span>
+        <button type="button" class="seg-btn active" data-metric="inicial">LOA Inicial</button>
+        <button type="button" class="seg-btn" data-metric="atualizada">Dotação Atualizada</button>
+        <button type="button" class="seg-btn" data-metric="empenhado">Empenhado</button>
+        <button type="button" class="seg-btn" data-metric="pago">Pago</button>
+      </div>
+      <div class="control-group" id="denom-selector">
+        <span class="control-label">Denominador ADCT:</span>
+        <button type="button" class="seg-btn active" data-denom="geral">Total Geral (incl. Nacional)</button>
+        <button type="button" class="seg-btn" data-denom="regionalizado">Somente Regionalizado (excl. Nacional)</button>
+      </div>
+    </section>
+
+    <!-- KPIs -->
+    <section class="kpi-grid" id="kpi-grid"></section>
+
+    <!-- Verificação Constitucional -->
+    <section class="card" style="margin-bottom: 20px;">
+      <div class="section-title">
+        <span class="section-title-left">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+          Verificação Constitucional — Art. 42 do ADCT (EC 89/2015, vigente até 05/10/2028)
+        </span>
+        <span class="badge badge-info" id="adct-base-badge">Base: LOA Inicial</span>
+      </div>
+      <div class="adct-grid" id="adct-grid"></div>
+      <div class="comparison-box" id="comparison-box"></div>
+      <div class="footnote">
+        <strong>Nota de transparência (Art. 42, ADCT):</strong> Este painel verifica o recorte regional obrigatório (<strong>50% no Nordeste</strong>, preferencialmente no Semiárido, e <strong>20% no Centro-Oeste</strong>) na Subfunção 607 utilizando o Localizador/Subtítulo oficial do SIOP. A exigência adicional do parágrafo único do Art. 42 — destinar pelo menos <strong>50% desses recursos à agricultura familiar</strong> — depende de classificação programática específica (Plano Orçamentário / ação) não detalhada apenas pela subfunção 607 no SIOP.
+      </div>
+    </section>
+
+    <!-- Gráficos -->
+    <section class="charts-grid">
+      <div class="card">
+        <div class="section-title">
+          <span class="section-title-left">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+            Distribuição por Região
+          </span>
+        </div>
+        <div id="chart-regioes"></div>
+      </div>
+
+      <div class="card">
+        <div class="section-title">
+          <span class="section-title-left">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="18" rx="1"/><rect x="14" y="9" width="7" height="12" rx="1"/>
+            </svg>
+            Distribuição por Unidade Orçamentária do MIDR
+          </span>
+        </div>
+        <div id="chart-uos"></div>
+      </div>
+    </section>
+
+    <!-- Tabela Detalhada -->
+    <section class="card">
+      <div class="section-title">
+        <span class="section-title-left">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/>
+          </svg>
+          Detalhamento das Dotações e Execução (Subfunção 607 — MIDR 2026)
+        </span>
+        <span class="badge badge-info" id="table-count">0 registros</span>
+      </div>
+
+      <div class="filters-row">
+        <input type="text" id="filter-search" placeholder="Buscar por ação, órgão vinculado, localizador ou programa..." aria-label="Buscar registros" />
+        <select id="filter-regiao" aria-label="Filtrar por Região"><option value="">Todas as Regiões</option></select>
+        <select id="filter-uo" aria-label="Filtrar por Unidade Orçamentária"><option value="">Todas as Unidades do MIDR</option></select>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Região</th>
+              <th>Subtítulo / Localizador</th>
+              <th>Unidade Orçamentária (MIDR)</th>
+              <th>Ação Orçamentária</th>
+              <th>Grupo / RP</th>
+              <th class="num">LOA Inicial (R$)</th>
+              <th class="num">Atualizada (R$)</th>
+              <th class="num">Empenhado (R$)</th>
+              <th class="num">Pago (R$)</th>
+            </tr>
+          </thead>
+          <tbody id="table-body"></tbody>
+          <tfoot id="table-foot"></tfoot>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4>Painel com Dados do MIDR — Órgão 53000</h4>
+        <p>Em 2026, <strong>100% da Subfunção 607 (Irrigação)</strong> no Orçamento Federal está concentrada no <strong>Ministério da Integração e do Desenvolvimento Regional (MIDR)</strong> e em suas unidades vinculadas:</p>
+        <p><code>53101</code> MIDR Administração Direta • <code>53201</code> CODEVASF • <code>53204</code> DNOCS • <code>53207</code> SUDECO</p>
+      </div>
+      <div>
+        <h4>Fonte Oficial e Metodologia</h4>
+        <p>Dados extraídos diretamente do <strong>SIOP / Dados Abertos do Orçamento Federal</strong> via endpoint público SPARQL.</p>
+        <p>Verificação regional baseada no Art. 42 do ADCT (EC 89/2015, vigente até 05/10/2028). A apuração de agricultura familiar (parágrafo único) exige detalhamento programático além da subfunção.</p>
+      </div>
+      <div>
+        <h4>Atualização e Transparência</h4>
+        <p id="footer-updated">Última coleta: --</p>
+        <p>Painel estático 100% autônomo (sem dependências externas de CDN), compatível com GitHub Pages e abertura local via <code>file://</code>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/irrigacao_2026.js"></script>
+  <script>
+    (function () {
+      const data = window.IRRIGACAO_DATA;
+      if (!data) {
+        document.body.innerHTML = '<div style="padding:32px;font-family:sans-serif;max-width:640px;margin:40px auto;background:#fff;border:1px solid #dce4ef;border-radius:12px;"><h2>Dados não encontrados</h2><p>Execute <code>fetch_siop_2026.ps1</code> para gerar <code>data/irrigacao_2026.js</code> e recarregue a página.</p></div>';
+        return;
+      }
+
+      let currentMetric = 'inicial';
+      let currentDenom = 'geral';
+
+      const metricLabels = {
+        inicial: 'LOA Inicial (Início do Ano)',
+        atualizada: 'Dotação Atualizada (Lei + Créditos)',
+        empenhado: 'Empenhado (Reservado)',
+        pago: 'Pago (Desembolsado)'
+      };
+
+      const esc = (str) => String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+
+      const fmtBRL = (v) => new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(v || 0);
+      const fmtMi = (v) => `R$ ${((v || 0) / 1e6).toFixed(2).replace('.', ',')} mi`;
+      const fmtPct = (v) => `${(v || 0).toFixed(2).replace('.', ',')}%`;
+
+      document.getElementById('pill-updated').textContent = `Atualizado em: ${data.metadata.atualizadoEmBr}`;
+      document.getElementById('footer-updated').textContent = `Última coleta automatizada: ${data.metadata.atualizadoEmBr} (${data.metadata.totalRegistros} registros)`;
+
+      function getRegValue(regName, metric) {
+        const found = data.regioes.find(r => r.regiao === regName);
+        return found ? (found[metric] || 0) : 0;
+      }
+
+      function renderExecutiveSummary() {
+        const autoTotal = data.totais.autografo || 0;
+        const autoNePct = autoTotal > 0 ? (getRegValue('Nordeste', 'autografo') / autoTotal) * 100 : 0;
+        const autoCoPct = autoTotal > 0 ? (getRegValue('Centro-Oeste', 'autografo') / autoTotal) * 100 : 0;
+
+        const ini = data.adctArt42.inicial;
+        const atu = data.adctArt42.atualizada;
+        const pag = data.adctArt42.pago;
+
+        document.getElementById('exec-summary').innerHTML = `
+          <div class="exec-header">
+            <span class="exec-kicker">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+              </svg>
+              Resumo Executivo em Linguagem Simples
+            </span>
+            <span class="badge badge-warn">Cumpre na Dotação Atualizada • Baixo pagamento no Centro-Oeste</span>
+          </div>
+          <h2 class="exec-question">O MIDR está cumprindo os mínimos constitucionais de irrigação em 2026?</h2>
+          <p class="exec-answer">
+            <strong>Depende da etapa do orçamento observada.</strong> No texto aprovado pelo Congresso (Autógrafo), os mínimos estavam atendidos. Na publicação da LOA Inicial, o Nordeste ficou abaixo dos 50%. Ao longo do ano, novos créditos corrigiram o orçamento atualizado — hoje <strong>ambas as regiões cumprem os mínimos na Dotação Atualizada</strong>. Porém, na prática do dinheiro efetivamente desembolsado (<strong>Pago</strong>), o Centro-Oeste ainda aparece muito abaixo dos 20%.
+          </p>
+
+          <div class="trajectory-grid">
+            <div class="traj-step">
+              <div class="traj-step-title">1. Autógrafo (Congresso)</div>
+              <div class="traj-step-val">${fmtMi(autoTotal)}</div>
+              <div class="traj-step-desc">Nordeste: <strong>${fmtPct(autoNePct)}</strong> • Centro-Oeste: <strong>${fmtPct(autoCoPct)}</strong><br><span class="badge badge-ok" style="margin-top:5px;">Atendia 50% NE e 20% CO</span></div>
+            </div>
+            <div class="traj-step">
+              <div class="traj-step-title">2. LOA Inicial (Sanção)</div>
+              <div class="traj-step-val">${fmtMi(ini.totalGeral)}</div>
+              <div class="traj-step-desc">Nordeste caiu para <strong>${fmtPct(ini.nordeste.pctSobreTotalGeral)}</strong> • Centro-Oeste: <strong>${fmtPct(ini.centroOeste.pctSobreTotalGeral)}</strong><br><span class="badge badge-fail" style="margin-top:5px;">NE abaixo de 50%</span></div>
+            </div>
+            <div class="traj-step">
+              <div class="traj-step-title">3. Dotação Atualizada</div>
+              <div class="traj-step-val">${fmtMi(atu.totalGeral)}</div>
+              <div class="traj-step-desc">Com créditos adicionais: Nordeste subiu para <strong>${fmtPct(atu.nordeste.pctSobreTotalGeral)}</strong> e Centro-Oeste ficou em <strong>${fmtPct(atu.centroOeste.pctSobreTotalGeral)}</strong><br><span class="badge badge-ok" style="margin-top:5px;">Ambos atendem</span></div>
+            </div>
+            <div class="traj-step">
+              <div class="traj-step-title">4. Execução Paga (Caixa)</div>
+              <div class="traj-step-val">${fmtMi(pag.totalGeral)}</div>
+              <div class="traj-step-desc">Nordeste: <strong>${fmtPct(pag.nordeste.pctSobreTotalGeral)}</strong> • Centro-Oeste: <strong>${fmtPct(pag.centroOeste.pctSobreTotalGeral)}</strong><br><span class="badge badge-fail" style="margin-top:5px;">CO muito abaixo de 20%</span></div>
+            </div>
+          </div>
+
+          <div class="transparency-alert">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
+            </svg>
+            <div>
+              <strong>Aviso de transparência:</strong> Este painel verifica o recorte regional (mínimo de 50% no Nordeste e 20% no Centro-Oeste) na Subfunção 607. A exigência adicional do parágrafo único do Art. 42 da Constituição — aplicar pelo menos <strong>50% desses recursos em agricultura familiar</strong> — depende de classificação programática específica não detalhada apenas pela subfunção no SIOP.
+            </div>
+          </div>
+        `;
+      }
+
+      // Populate filters
+      const regSet = [...new Set(data.itens.map(i => i.regiao))].sort();
+      const uoSet = [...new Map(data.itens.map(i => [i.uoCod, `${i.uoCod} — ${i.uoLabel}`])).entries()]
+        .sort((a, b) => a[0].localeCompare(b[0]));
+
+      const selReg = document.getElementById('filter-regiao');
+      const selUo = document.getElementById('filter-uo');
+
+      regSet.forEach(r => {
+        const opt = document.createElement('option');
+        opt.value = r;
+        opt.textContent = r;
+        selReg.appendChild(opt);
+      });
+
+      uoSet.forEach(([cod, lbl]) => {
+        const opt = document.createElement('option');
+        opt.value = cod;
+        opt.textContent = lbl;
+        selUo.appendChild(opt);
+      });
+
+      function renderKPIs() {
+        const totalGeral = data.totais[currentMetric] || 0;
+        const nac = getRegValue('Nacional', currentMetric);
+        const ne = getRegValue('Nordeste', currentMetric);
+        const co = getRegValue('Centro-Oeste', currentMetric);
+        const denom = currentDenom === 'geral' ? totalGeral : Math.max(totalGeral - nac, 0);
+
+        const pctNe = denom > 0 ? (ne / denom) * 100 : 0;
+        const pctCo = denom > 0 ? (co / denom) * 100 : 0;
+        const pctNac = totalGeral > 0 ? (nac / totalGeral) * 100 : 0;
+        const execPct = data.totais.atualizada > 0 ? (data.totais.empenhado / data.totais.atualizada) * 100 : 0;
+        const denomTxt = currentDenom === 'geral' ? 'Total Geral' : 'Somente Regionalizado';
+
+        document.getElementById('kpi-grid').innerHTML = `
+          <div class="kpi-card">
+            <div class="kpi-label">Total MIDR (Subfunção 607)</div>
+            <div class="kpi-value">${fmtBRL(totalGeral)}</div>
+            <div class="kpi-sub">${metricLabels[currentMetric]}</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Região Nordeste</div>
+            <div class="kpi-value" style="color:var(--ne-color)">${fmtBRL(ne)}</div>
+            <div class="kpi-sub">${fmtPct(pctNe)} sobre ${denomTxt} (mín. 50%)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Região Centro-Oeste</div>
+            <div class="kpi-value" style="color:var(--co-color)">${fmtBRL(co)}</div>
+            <div class="kpi-sub">${fmtPct(pctCo)} sobre ${denomTxt} (mín. 20%)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Nacional (Sem Região Fixa)</div>
+            <div class="kpi-value" style="color:var(--nac-color)">${fmtBRL(nac)}</div>
+            <div class="kpi-sub">${fmtPct(pctNac)} do total • Empenhado/Atu.: ${fmtPct(execPct)}</div>
+          </div>
+        `;
+      }
+
+      function renderADCT() {
+        const adct = data.adctArt42[currentMetric];
+        const useGeral = currentDenom === 'geral';
+        const denomVal = useGeral ? adct.totalGeral : adct.totalRegionalizado;
+
+        document.getElementById('adct-base-badge').textContent =
+          `Base: ${metricLabels[currentMetric]} • ${useGeral ? 'Total Geral' : 'Somente Regionalizado'}`;
+
+        const cards = [
+          {
+            title: 'Região Nordeste (Inciso II — pref. Semiárido)',
+            minPct: 50,
+            valor: adct.nordeste.valor,
+            pct: useGeral ? adct.nordeste.pctSobreTotalGeral : adct.nordeste.pctSobreRegionalizado,
+            ok: useGeral ? adct.nordeste.atendeTotalGeral : adct.nordeste.atendeRegionalizado,
+            color: 'var(--ne-color)'
+          },
+          {
+            title: 'Região Centro-Oeste (Inciso I)',
+            minPct: 20,
+            valor: adct.centroOeste.valor,
+            pct: useGeral ? adct.centroOeste.pctSobreTotalGeral : adct.centroOeste.pctSobreRegionalizado,
+            ok: useGeral ? adct.centroOeste.atendeTotalGeral : adct.centroOeste.atendeRegionalizado,
+            color: 'var(--co-color)'
+          }
+        ];
+
+        document.getElementById('adct-grid').innerHTML = cards.map(c => {
+          const diffVal = c.valor - (denomVal * (c.minPct / 100));
+          const diffPp = c.pct - c.minPct;
+          const barW = Math.min(c.pct, 100);
+          return `
+            <div class="adct-card">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                <strong>${c.title}</strong>
+                <span class="badge ${c.ok ? 'badge-ok' : 'badge-fail'}">${c.ok ? 'Atende ao mínimo' : 'Abaixo do mínimo'}</span>
+              </div>
+              <div style="margin-top:10px; font-size:1.35rem; font-weight:800; color:var(--navy-900);">
+                ${fmtPct(c.pct)} <span style="font-size:0.9rem; font-weight:600; color:var(--text-muted);">(${fmtBRL(c.valor)})</span>
+              </div>
+              <div class="gauge-wrap">
+                <div class="gauge-fill" style="width:${barW}%; background:${c.ok ? c.color : '#dc2626'};"></div>
+                <div class="gauge-marker" style="left:${c.minPct}%;">
+                  <span class="gauge-marker-label">Mín. ${c.minPct}%</span>
+                </div>
+              </div>
+              <div style="font-size:0.83rem; color:var(--text-muted);">
+                Diferença em relação ao mínimo (${fmtBRL(denomVal * c.minPct / 100)}):
+                <strong style="color:${diffVal >= 0 ? 'var(--ok)' : 'var(--fail)'}">
+                  ${diffVal >= 0 ? '+' : ''}${fmtBRL(diffVal)} (${diffPp >= 0 ? '+' : ''}${diffPp.toFixed(2).replace('.', ',')} p.p.)
+                </strong>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        const ini = data.adctArt42.inicial;
+        const atu = data.adctArt42.atualizada;
+        document.getElementById('comparison-box').innerHTML = `
+          <strong>Comparativo rápido — LOA Inicial vs. Dotação Atualizada (sobre o Total Geral):</strong>
+          <div class="comparison-grid">
+            <div class="comp-item">
+              <div style="margin-bottom:6px;"><strong>LOA Inicial (${fmtBRL(ini.totalGeral)})</strong></div>
+              <div>Nordeste: <strong>${fmtPct(ini.nordeste.pctSobreTotalGeral)}</strong> <span class="badge ${ini.nordeste.atendeTotalGeral ? 'badge-ok' : 'badge-fail'}">${ini.nordeste.atendeTotalGeral ? 'Atende' : 'Abaixo de 50%'}</span></div>
+              <div style="margin-top:5px;">Centro-Oeste: <strong>${fmtPct(ini.centroOeste.pctSobreTotalGeral)}</strong> <span class="badge ${ini.centroOeste.atendeTotalGeral ? 'badge-ok' : 'badge-fail'}">${ini.centroOeste.atendeTotalGeral ? 'Atende' : 'Abaixo de 20%'}</span></div>
+            </div>
+            <div class="comp-item">
+              <div style="margin-bottom:6px;"><strong>Dotação Atualizada (${fmtBRL(atu.totalGeral)})</strong></div>
+              <div>Nordeste: <strong>${fmtPct(atu.nordeste.pctSobreTotalGeral)}</strong> <span class="badge ${atu.nordeste.atendeTotalGeral ? 'badge-ok' : 'badge-fail'}">${atu.nordeste.atendeTotalGeral ? 'Atende' : 'Abaixo de 50%'}</span></div>
+              <div style="margin-top:5px;">Centro-Oeste: <strong>${fmtPct(atu.centroOeste.pctSobreTotalGeral)}</strong> <span class="badge ${atu.centroOeste.atendeTotalGeral ? 'badge-ok' : 'badge-fail'}">${atu.centroOeste.atendeTotalGeral ? 'Atende' : 'Abaixo de 20%'}</span></div>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderCharts() {
+        const total = data.totais[currentMetric] || 1;
+        const regColors = {
+          'Nordeste': 'var(--ne-color)',
+          'Centro-Oeste': 'var(--co-color)',
+          'Nacional': 'var(--nac-color)'
+        };
+
+        const regSorted = [...data.regioes].sort((a, b) => (b[currentMetric] || 0) - (a[currentMetric] || 0));
+        document.getElementById('chart-regioes').innerHTML = regSorted.map(r => {
+          const v = r[currentMetric] || 0;
+          const pct = (v / total) * 100;
+          const col = regColors[r.regiao] || 'var(--other-color)';
+          return `
+            <div class="bar-row">
+              <div class="bar-row-head">
+                <strong>${esc(r.regiao)}</strong>
+                <span>${fmtBRL(v)} (${fmtPct(pct)})</span>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width:${Math.min(pct, 100)}%; background:${col};"></div>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        const uoSorted = [...data.unidadesOrcamentarias].sort((a, b) => (b[currentMetric] || 0) - (a[currentMetric] || 0));
+        document.getElementById('chart-uos').innerHTML = uoSorted.map(u => {
+          const v = u[currentMetric] || 0;
+          const pct = (v / total) * 100;
+          return `
+            <div class="bar-row">
+              <div class="bar-row-head">
+                <span><strong>${esc(u.uoCod)}</strong> — ${esc(u.uoLabel)}</span>
+                <span style="white-space:nowrap;">${fmtBRL(v)} (${fmtPct(pct)})</span>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width:${Math.min(pct, 100)}%; background:var(--navy-700);"></div>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      function renderTable() {
+        const q = document.getElementById('filter-search').value.trim().toLowerCase();
+        const fReg = selReg.value;
+        const fUo = selUo.value;
+
+        const filtered = data.itens.filter(i => {
+          if (fReg && i.regiao !== fReg) return false;
+          if (fUo && i.uoCod !== fUo) return false;
+          if (q) {
+            const hay = `${i.regiao} ${i.stCod} ${i.stLabel} ${i.uoCod} ${i.uoLabel} ${i.acCod} ${i.acLabel} ${i.progLabel}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        document.getElementById('table-count').textContent = `${filtered.length} registros`;
+
+        let sumIni = 0, sumAtu = 0, sumEmp = 0, sumPag = 0;
+        document.getElementById('table-body').innerHTML = filtered.map(i => {
+          sumIni += i.inicial;
+          sumAtu += i.atualizada;
+          sumEmp += i.empenhado;
+          sumPag += i.pago;
+          return `
+            <tr>
+              <td><span class="badge badge-info">${esc(i.regiao)}</span></td>
+              <td><strong>${esc(i.stCod)}</strong> — ${esc(i.stLabel)}</td>
+              <td><strong>${esc(i.uoCod)}</strong> — ${esc(i.uoLabel)}</td>
+              <td><strong>${esc(i.acCod)}</strong> — ${esc(i.acLabel)}</td>
+              <td title="${esc(i.gndLabel || '')}">GND ${esc(i.gndCod)} / RP ${esc(i.rpCod)}</td>
+              <td class="num">${fmtBRL(i.inicial)}</td>
+              <td class="num">${fmtBRL(i.atualizada)}</td>
+              <td class="num">${fmtBRL(i.empenhado)}</td>
+              <td class="num">${fmtBRL(i.pago)}</td>
+            </tr>
+          `;
+        }).join('');
+
+        document.getElementById('table-foot').innerHTML = `
+          <tr>
+            <td colspan="5">Total Filtrado (${filtered.length} itens)</td>
+            <td class="num">${fmtBRL(sumIni)}</td>
+            <td class="num">${fmtBRL(sumAtu)}</td>
+            <td class="num">${fmtBRL(sumEmp)}</td>
+            <td class="num">${fmtBRL(sumPag)}</td>
+          </tr>
+        `;
+      }
+
+      function renderAll() {
+        renderKPIs();
+        renderADCT();
+        renderCharts();
+        renderTable();
+      }
+
+      document.querySelectorAll('#metric-selector .seg-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#metric-selector .seg-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentMetric = btn.dataset.metric;
+          renderAll();
+        });
+      });
+
+      document.querySelectorAll('#denom-selector .seg-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#denom-selector .seg-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentDenom = btn.dataset.denom;
+          renderAll();
+        });
+      });
+
+      document.getElementById('filter-search').addEventListener('input', renderTable);
+      selReg.addEventListener('change', renderTable);
+      selUo.addEventListener('change', renderTable);
+
+      renderExecutiveSummary();
+      renderAll();
+    })();
+  </script>
+</body>
+</html>

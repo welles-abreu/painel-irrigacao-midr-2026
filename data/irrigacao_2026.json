@@ -4,18 +4,18 @@
     "subfuncao": "607 - Irrigacao",
     "fonte": "SIOP / Dados Abertos do Orcamento Federal (SPARQL)",
     "endpoint": "https://www1.siop.planejamento.gov.br/sparql/",
-    "atualizadoEmIso": "2026-12-04T17:03:35-03:00",
-    "atualizadoEmBr": "04/12/2026 17:03:35",
+    "atualizadoEmIso": "2026-12-05T17:07:53-03:00",
+    "atualizadoEmBr": "05/12/2026 17:07:53",
     "totalRegistros": 29
   },
   "totais": {
-    "autografo": 86781384.0,
-    "inicial": 56306998.0,
-    "ploa": 25560387.0,
-    "atualizada": 164484135.0,
     "empenhado": 111417689.65,
-    "pago": 76279158.29,
-    "liquidado": 78691886.18
+    "inicial": 56306998.0,
+    "liquidado": 78693885.83,
+    "pago": 76286604.84,
+    "atualizada": 164484135.0,
+    "ploa": 25560387.0,
+    "autografo": 86781384.0
   },
   "adctArt42": {
     "norma": "Art. 42 do ADCT (CF/1988, redacao EC 89/2015 - vigente ate 05/10/2028)",
@@ -91,23 +91,23 @@
     },
     "pago": {
       "base": "pago",
-      "totalGeral": 76279158.29,
-      "totalRegionalizado": 68226447.73,
+      "totalGeral": 76286604.84,
+      "totalRegionalizado": 68230161.30,
       "nordeste": {
-        "valor": 67683660.82,
+        "valor": 67686639.26,
         "minimoPct": 50.0,
         "pctSobreTotalGeral": 88.73,
         "atendeTotalGeral": true,
-        "diferencaValorTotalGeral": 29544081.68,
+        "diferencaValorTotalGeral": 29543336.84,
         "pctSobreRegionalizado": 99.20,
         "atendeRegionalizado": true
       },
       "centroOeste": {
-        "valor": 542786.91,
+        "valor": 543522.04,
         "minimoPct": 20.0,
         "pctSobreTotalGeral": 0.71,
         "atendeTotalGeral": false,
-        "diferencaValorTotalGeral": -14713044.75,
+        "diferencaValorTotalGeral": -14713798.93,
         "pctSobreRegionalizado": 0.80,
         "atendeRegionalizado": false
       }
@@ -121,8 +121,8 @@
       "inicial": 17356277.0,
       "atualizada": 32896827.0,
       "empenhado": 17525330.66,
-      "liquidado": 552626.00,
-      "pago": 542786.91
+      "liquidado": 553335.53,
+      "pago": 543522.04
     },
     {
       "regiao": "Nacional",
@@ -131,8 +131,8 @@
       "inicial": 26034415.0,
       "atualizada": 23994498.0,
       "empenhado": 18016544.95,
-      "liquidado": 8096937.27,
-      "pago": 8052710.56
+      "liquidado": 8098227.39,
+      "pago": 8056443.54
     },
     {
       "regiao": "Nordeste",
@@ -142,7 +142,7 @@
       "atualizada": 107592810.0,
       "empenhado": 75875814.04,
       "liquidado": 70042322.91,
-      "pago": 67683660.82
+      "pago": 67686639.26
     }
   ],
   "unidadesOrcamentarias": [
@@ -156,22 +156,13 @@
       "pago": 0.0
     },
     {
-      "uoCod": "53101",
-      "uoLabel": "Ministério da Integração e do Desenvolvimento Regional - Administração Direta",
-      "inicial": 34100596.0,
-      "atualizada": 46296119.0,
-      "empenhado": 26428576.54,
-      "liquidado": 6769359.75,
-      "pago": 6760639.47
-    },
-    {
       "uoCod": "53201",
       "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
       "inicial": 18574717.0,
       "atualizada": 114860321.0,
       "empenhado": 81747812.32,
-      "liquidado": 70418945.37,
-      "pago": 68061181.61
+      "liquidado": 70419708.42,
+      "pago": 68068628.16
     },
     {
       "uoCod": "53204",
@@ -179,8 +170,17 @@
       "inicial": 3331685.0,
       "atualizada": 3027695.0,
       "empenhado": 2941300.79,
-      "liquidado": 1503581.06,
+      "liquidado": 1504817.66,
       "pago": 1457337.21
+    },
+    {
+      "uoCod": "53101",
+      "uoLabel": "Ministério da Integração e do Desenvolvimento Regional - Administração Direta",
+      "inicial": 34100596.0,
+      "atualizada": 46296119.0,
+      "empenhado": 26428576.54,
+      "liquidado": 6769359.75,
+      "pago": 6760639.47
     }
   ],
   "itens": [
@@ -328,8 +328,8 @@
       "inicial": 2370899.0,
       "atualizada": 2370899.0,
       "empenhado": 2370899.0,
-      "liquidado": 12411.08,
-      "pago": 11675.95
+      "liquidado": 13120.61,
+      "pago": 12411.08
     },
     {
       "uoCod": "53201",
@@ -370,8 +370,8 @@
       "inicial": 2482976.0,
       "atualizada": 1482976.0,
       "empenhado": 1482976.0,
-      "liquidado": 401339.41,
-      "pago": 357822.23
+      "liquidado": 401392.93,
+      "pago": 361555.21
     },
     {
       "uoCod": "53201",
@@ -433,7 +433,7 @@
       "inicial": 1008209.0,
       "atualizada": 1260261.0,
       "empenhado": 1260261.0,
-      "liquidado": 1127750.53,
+      "liquidado": 1128987.13,
       "pago": 1127750.53
     },
     {
@@ -581,7 +581,7 @@
       "atualizada": 500000.0,
       "empenhado": 500000.0,
       "liquidado": 150219.44,
-      "pago": 147241.0
+      "pago": 150219.44
     },
     {
       "uoCod": "53204",

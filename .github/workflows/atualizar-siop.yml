@@ -2,8 +2,8 @@ name: Atualização Diária SIOP (09h BRT)
 
 on:
   schedule:
-    # 09:00 America/Sao_Paulo (UTC-3) = 12:00 UTC
-    - cron: '0 12 * * *'
+    # 09:13 America/Sao_Paulo (UTC-3) = 12:13 UTC (minuto fora de pico para evitar fila :00 do GitHub)
+    - cron: '13 12 * * *'
   workflow_dispatch:
 
 permissions:

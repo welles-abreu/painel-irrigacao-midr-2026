@@ -4,18 +4,18 @@ window.IRRIGACAO_DATA = {
     "subfuncao": "607 - Irrigacao",
     "fonte": "SIOP / Dados Abertos do Orcamento Federal (SPARQL)",
     "endpoint": "https://www1.siop.planejamento.gov.br/sparql/",
-    "atualizadoEmIso": "2026-12-05T17:07:53-03:00",
-    "atualizadoEmBr": "05/12/2026 17:07:53",
+    "atualizadoEmIso": "2026-12-06T16:36:10-03:00",
+    "atualizadoEmBr": "06/12/2026 16:36:10",
     "totalRegistros": 29
   },
   "totais": {
     "empenhado": 111417689.65,
-    "inicial": 56306998.0,
-    "liquidado": 78693885.83,
     "pago": 76286604.84,
     "atualizada": 164484135.0,
     "ploa": 25560387.0,
-    "autografo": 86781384.0
+    "autografo": 86781384.0,
+    "inicial": 56306998.0,
+    "liquidado": 78693885.83
   },
   "adctArt42": {
     "norma": "Art. 42 do ADCT (CF/1988, redacao EC 89/2015 - vigente ate 05/10/2028)",
@@ -147,24 +147,6 @@ window.IRRIGACAO_DATA = {
   ],
   "unidadesOrcamentarias": [
     {
-      "uoCod": "53207",
-      "uoLabel": "Superintendência do Desenvolvimento do Centro-Oeste - SUDECO",
-      "inicial": 300000.0,
-      "atualizada": 300000.0,
-      "empenhado": 300000.0,
-      "liquidado": 0.0,
-      "pago": 0.0
-    },
-    {
-      "uoCod": "53201",
-      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
-      "inicial": 18574717.0,
-      "atualizada": 114860321.0,
-      "empenhado": 81747812.32,
-      "liquidado": 70419708.42,
-      "pago": 68068628.16
-    },
-    {
       "uoCod": "53204",
       "uoLabel": "Departamento Nacional de Obras Contra as Secas - DNOCS",
       "inicial": 3331685.0,
@@ -174,6 +156,15 @@ window.IRRIGACAO_DATA = {
       "pago": 1457337.21
     },
     {
+      "uoCod": "53207",
+      "uoLabel": "Superintendência do Desenvolvimento do Centro-Oeste - SUDECO",
+      "inicial": 300000.0,
+      "atualizada": 300000.0,
+      "empenhado": 300000.0,
+      "liquidado": 0.0,
+      "pago": 0.0
+    },
+    {
       "uoCod": "53101",
       "uoLabel": "Ministério da Integração e do Desenvolvimento Regional - Administração Direta",
       "inicial": 34100596.0,
@@ -181,6 +172,15 @@ window.IRRIGACAO_DATA = {
       "empenhado": 26428576.54,
       "liquidado": 6769359.75,
       "pago": 6760639.47
+    },
+    {
+      "uoCod": "53201",
+      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
+      "inicial": 18574717.0,
+      "atualizada": 114860321.0,
+      "empenhado": 81747812.32,
+      "liquidado": 70419708.42,
+      "pago": 68068628.16
     }
   ],
   "itens": [

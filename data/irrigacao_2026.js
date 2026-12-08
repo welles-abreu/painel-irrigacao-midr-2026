@@ -4,18 +4,18 @@ window.IRRIGACAO_DATA = {
     "subfuncao": "607 - Irrigacao",
     "fonte": "SIOP / Dados Abertos do Orcamento Federal (SPARQL)",
     "endpoint": "https://www1.siop.planejamento.gov.br/sparql/",
-    "atualizadoEmIso": "2026-12-07T22:53:24-03:00",
-    "atualizadoEmBr": "07/12/2026 22:53:24",
+    "atualizadoEmIso": "2026-12-08T20:30:00-03:00",
+    "atualizadoEmBr": "08/12/2026 20:30:00",
     "totalRegistros": 29
   },
   "totais": {
     "ploa": 25560387.0,
-    "pago": 76286604.84,
     "autografo": 86781384.0,
-    "inicial": 56306998.0,
+    "pago": 76294718.03,
     "empenhado": 111417689.65,
-    "liquidado": 78693885.83,
-    "atualizada": 164484135.0
+    "atualizada": 164484135.0,
+    "liquidado": 78693992.87,
+    "inicial": 56306998.0
   },
   "adctArt42": {
     "norma": "Art. 42 do ADCT (CF/1988, redacao EC 89/2015 - vigente ate 05/10/2028)",
@@ -91,23 +91,23 @@ window.IRRIGACAO_DATA = {
     },
     "pago": {
       "base": "pago",
-      "totalGeral": 76286604.84,
-      "totalRegionalizado": 68230161.30,
+      "totalGeral": 76294718.03,
+      "totalRegionalizado": 68237037.89,
       "nordeste": {
-        "valor": 67686639.26,
+        "valor": 67688413.24,
         "minimoPct": 50.0,
-        "pctSobreTotalGeral": 88.73,
+        "pctSobreTotalGeral": 88.72,
         "atendeTotalGeral": true,
-        "diferencaValorTotalGeral": 29543336.84,
+        "diferencaValorTotalGeral": 29541054.22,
         "pctSobreRegionalizado": 99.20,
         "atendeRegionalizado": true
       },
       "centroOeste": {
-        "valor": 543522.04,
+        "valor": 548624.65,
         "minimoPct": 20.0,
-        "pctSobreTotalGeral": 0.71,
+        "pctSobreTotalGeral": 0.72,
         "atendeTotalGeral": false,
-        "diferencaValorTotalGeral": -14713798.93,
+        "diferencaValorTotalGeral": -14710318.96,
         "pctSobreRegionalizado": 0.80,
         "atendeRegionalizado": false
       }
@@ -122,7 +122,7 @@ window.IRRIGACAO_DATA = {
       "atualizada": 32896827.0,
       "empenhado": 17525330.66,
       "liquidado": 553335.53,
-      "pago": 543522.04
+      "pago": 548624.65
     },
     {
       "regiao": "Nacional",
@@ -132,7 +132,7 @@ window.IRRIGACAO_DATA = {
       "atualizada": 23994498.0,
       "empenhado": 18016544.95,
       "liquidado": 8098227.39,
-      "pago": 8056443.54
+      "pago": 8057680.14
     },
     {
       "regiao": "Nordeste",
@@ -141,11 +141,20 @@ window.IRRIGACAO_DATA = {
       "inicial": 12916306.0,
       "atualizada": 107592810.0,
       "empenhado": 75875814.04,
-      "liquidado": 70042322.91,
-      "pago": 67686639.26
+      "liquidado": 70042429.95,
+      "pago": 67688413.24
     }
   ],
   "unidadesOrcamentarias": [
+    {
+      "uoCod": "53101",
+      "uoLabel": "Ministério da Integração e do Desenvolvimento Regional - Administração Direta",
+      "inicial": 34100596.0,
+      "atualizada": 46296119.0,
+      "empenhado": 26428576.54,
+      "liquidado": 6769359.75,
+      "pago": 6765032.55
+    },
     {
       "uoCod": "53207",
       "uoLabel": "Superintendência do Desenvolvimento do Centro-Oeste - SUDECO",
@@ -156,22 +165,13 @@ window.IRRIGACAO_DATA = {
       "pago": 0.0
     },
     {
-      "uoCod": "53101",
-      "uoLabel": "Ministério da Integração e do Desenvolvimento Regional - Administração Direta",
-      "inicial": 34100596.0,
-      "atualizada": 46296119.0,
-      "empenhado": 26428576.54,
-      "liquidado": 6769359.75,
-      "pago": 6760639.47
-    },
-    {
       "uoCod": "53201",
       "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
       "inicial": 18574717.0,
       "atualizada": 114860321.0,
       "empenhado": 81747812.32,
-      "liquidado": 70419708.42,
-      "pago": 68068628.16
+      "liquidado": 70419815.46,
+      "pago": 68071111.67
     },
     {
       "uoCod": "53204",
@@ -180,7 +180,7 @@ window.IRRIGACAO_DATA = {
       "atualizada": 3027695.0,
       "empenhado": 2941300.79,
       "liquidado": 1504817.66,
-      "pago": 1457337.21
+      "pago": 1458573.81
     }
   ],
   "itens": [
@@ -224,7 +224,7 @@ window.IRRIGACAO_DATA = {
       "atualizada": 21086010.0,
       "empenhado": 12360038.66,
       "liquidado": 508000.0,
-      "pago": 499279.72
+      "pago": 503672.8
     },
     {
       "uoCod": "53101",
@@ -329,7 +329,7 @@ window.IRRIGACAO_DATA = {
       "atualizada": 2370899.0,
       "empenhado": 2370899.0,
       "liquidado": 13120.61,
-      "pago": 12411.08
+      "pago": 13120.61
     },
     {
       "uoCod": "53201",
@@ -434,7 +434,7 @@ window.IRRIGACAO_DATA = {
       "atualizada": 1260261.0,
       "empenhado": 1260261.0,
       "liquidado": 1128987.13,
-      "pago": 1127750.53
+      "pago": 1128987.13
     },
     {
       "uoCod": "53201",
@@ -497,7 +497,7 @@ window.IRRIGACAO_DATA = {
       "atualizada": 1000000.0,
       "empenhado": 1000000.0,
       "liquidado": 74976.66,
-      "pago": 19959.44
+      "pago": 21733.42
     },
     {
       "uoCod": "53101",
@@ -580,7 +580,7 @@ window.IRRIGACAO_DATA = {
       "inicial": 500000.0,
       "atualizada": 500000.0,
       "empenhado": 500000.0,
-      "liquidado": 150219.44,
+      "liquidado": 150326.48,
       "pago": 150219.44
     },
     {
@@ -651,6 +651,27 @@ window.IRRIGACAO_DATA = {
       "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
       "progCod": "2321",
       "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
+      "acCod": "12FT",
+      "acLabel": "Implantação do Projeto Público de Irrigação Marrecas/Jenipapo com 1.000 ha",
+      "stCod": "0022",
+      "stLabel": "No Estado do Piauí",
+      "regiao": "Nordeste",
+      "gndCod": "4",
+      "gndLabel": "Investimentos",
+      "rpCod": "2",
+      "ploa": 100000.0,
+      "autografo": 100000.0,
+      "inicial": 100000.0,
+      "atualizada": 100000.0,
+      "empenhado": 100000.0,
+      "liquidado": 22772.28,
+      "pago": 22772.28
+    },
+    {
+      "uoCod": "53201",
+      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
+      "progCod": "2321",
+      "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
       "acCod": "140C",
       "acLabel": "Implantação dos Projetos Públicos de Irrigação do Canal do Sertão Alagoano com 13.579 ha no Estado de Alagoas",
       "stCod": "0027",
@@ -687,27 +708,6 @@ window.IRRIGACAO_DATA = {
       "empenhado": 100000.0,
       "liquidado": 0.0,
       "pago": 0.0
-    },
-    {
-      "uoCod": "53201",
-      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
-      "progCod": "2321",
-      "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
-      "acCod": "12FT",
-      "acLabel": "Implantação do Projeto Público de Irrigação Marrecas/Jenipapo com 1.000 ha",
-      "stCod": "0022",
-      "stLabel": "No Estado do Piauí",
-      "regiao": "Nordeste",
-      "gndCod": "4",
-      "gndLabel": "Investimentos",
-      "rpCod": "2",
-      "ploa": 100000.0,
-      "autografo": 100000.0,
-      "inicial": 100000.0,
-      "atualizada": 100000.0,
-      "empenhado": 100000.0,
-      "liquidado": 22772.28,
-      "pago": 22772.28
     },
     {
       "uoCod": "53101",

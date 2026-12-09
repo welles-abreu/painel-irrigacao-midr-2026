@@ -4,6 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Painel de Irrigação 2026 — Dados do MIDR (Órgão 53000) • Subfunção 607</title>
+  <meta name="description" content="Painel público interativo para acompanhar os recursos da Subfunção 607 (Irrigação) na LOA 2026 do MIDR (Órgão 53000) e verificar o cumprimento dos mínimos constitucionais regionais (Art. 42 do ADCT)." />
+  <link rel="canonical" href="https://welles-abreu.github.io/painel-irrigacao-midr-2026/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Painel de Irrigação 2026 — Dados do MIDR (Órgão 53000) • Subfunção 607" />
+  <meta property="og:description" content="Acompanhe os recursos da Subfunção 607 (Irrigação) na LOA 2026 do MIDR e verifique o cumprimento dos mínimos constitucionais regionais do Art. 42 do ADCT." />
+  <meta property="og:url" content="https://welles-abreu.github.io/painel-irrigacao-midr-2026/" />
   <style>
     :root {
       --bg: #f4f7fb;
@@ -46,6 +54,30 @@
       color: var(--text);
       line-height: 1.55;
       -webkit-font-smoothing: antialiased;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--navy-900);
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 0 0 8px 0;
+      font-weight: 700;
+      font-size: 0.9rem;
+      z-index: 1000;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      left: 8px;
+      top: 8px;
+    }
+
+    :focus-visible {
+      outline: 3px solid #10b981;
+      outline-offset: 2px;
     }
 
     /* Institutional Header */
@@ -684,6 +716,7 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Ir para o conteúdo principal</a>
   <header>
     <div class="header-inner">
       <div class="org-banner">
@@ -716,7 +749,7 @@
     </div>
   </header>
 
-  <main class="container">
+  <main id="main-content" class="container">
     <!-- Resumo Executivo em Linguagem Simples -->
     <section class="exec-card" id="exec-summary" aria-label="Resumo Executivo em Linguagem Simples"></section>
 
@@ -761,15 +794,15 @@
     <section class="controls-bar" aria-label="Filtros de visualização">
       <div class="control-group" id="metric-selector">
         <span class="control-label">Base de Cálculo:</span>
-        <button type="button" class="seg-btn active" data-metric="inicial">LOA Inicial</button>
-        <button type="button" class="seg-btn" data-metric="atualizada">Dotação Atualizada</button>
-        <button type="button" class="seg-btn" data-metric="empenhado">Empenhado</button>
-        <button type="button" class="seg-btn" data-metric="pago">Pago</button>
+        <button type="button" class="seg-btn active" data-metric="inicial" aria-pressed="true">LOA Inicial</button>
+        <button type="button" class="seg-btn" data-metric="atualizada" aria-pressed="false">Dotação Atualizada</button>
+        <button type="button" class="seg-btn" data-metric="empenhado" aria-pressed="false">Empenhado</button>
+        <button type="button" class="seg-btn" data-metric="pago" aria-pressed="false">Pago</button>
       </div>
       <div class="control-group" id="denom-selector">
         <span class="control-label">Denominador ADCT:</span>
-        <button type="button" class="seg-btn active" data-denom="geral">Total Geral (incl. Nacional)</button>
-        <button type="button" class="seg-btn" data-denom="regionalizado">Somente Regionalizado (excl. Nacional)</button>
+        <button type="button" class="seg-btn active" data-denom="geral" aria-pressed="true">Total Geral (incl. Nacional)</button>
+        <button type="button" class="seg-btn" data-denom="regionalizado" aria-pressed="false">Somente Regionalizado (excl. Nacional)</button>
       </div>
     </section>
 
@@ -1250,8 +1283,12 @@
 
       document.querySelectorAll('#metric-selector .seg-btn').forEach(btn => {
         btn.addEventListener('click', () => {
-          document.querySelectorAll('#metric-selector .seg-btn').forEach(b => b.classList.remove('active'));
+          document.querySelectorAll('#metric-selector .seg-btn').forEach(b => {
+            b.classList.remove('active');
+            b.setAttribute('aria-pressed', 'false');
+          });
           btn.classList.add('active');
+          btn.setAttribute('aria-pressed', 'true');
           currentMetric = btn.dataset.metric;
           renderAll();
         });
@@ -1259,8 +1296,12 @@
 
       document.querySelectorAll('#denom-selector .seg-btn').forEach(btn => {
         btn.addEventListener('click', () => {
-          document.querySelectorAll('#denom-selector .seg-btn').forEach(b => b.classList.remove('active'));
+          document.querySelectorAll('#denom-selector .seg-btn').forEach(b => {
+            b.classList.remove('active');
+            b.setAttribute('aria-pressed', 'false');
+          });
           btn.classList.add('active');
+          btn.setAttribute('aria-pressed', 'true');
           currentDenom = btn.dataset.denom;
           renderAll();
         });

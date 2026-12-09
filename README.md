@@ -1,5 +1,7 @@
 # Painel Orçamentário de Irrigação 2026 — Dados do MIDR (Subfunção 607)
 
+🌐 **Painel publicado:** [https://welles-abreu.github.io/painel-irrigacao-midr-2026/](https://welles-abreu.github.io/painel-irrigacao-midr-2026/)
+
 Painel público interativo para acompanhar os recursos da **Subfunção 607 (Irrigação)** na **Lei Orçamentária Anual (LOA) de 2026** e verificar o cumprimento dos mínimos constitucionais regionais previstos no **Art. 42 do ADCT** (Emenda Constitucional nº 89/2015, vigente até 05/10/2028).
 
 Em 2026, **100% da Subfunção 607 (Irrigação)** no Orçamento Federal está concentrada no **Ministério da Integração e do Desenvolvimento Regional (MIDR — Órgão 53000)** e em suas unidades vinculadas:
@@ -65,3 +67,9 @@ Para atualizar os dados diretamente do SIOP em ambiente Windows/PowerShell:
 ## Créditos de Automação
 
 - Coleta automatizada diária (09:00) via `fetch_siop_2026.ps1` consultando o endpoint SPARQL oficial do SIOP, com geração automática de `data/irrigacao_2026.json`, `data/irrigacao_2026.js` e registro em `data/historico_atualizacoes.csv`.
+
+---
+
+## Licença
+
+Distribuído sob a licença **MIT** — veja o arquivo [LICENSE](LICENSE) para detalhes. Copyright (c) 2026 Welles Matias de Abreu.

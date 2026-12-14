@@ -4,18 +4,18 @@
     "subfuncao": "607 - Irrigacao",
     "fonte": "SIOP / Dados Abertos do Orcamento Federal (SPARQL)",
     "endpoint": "https://www1.siop.planejamento.gov.br/sparql/",
-    "atualizadoEmIso": "2026-12-13T01:19:17-03:00",
-    "atualizadoEmBr": "13/12/2026 01:19:17",
+    "atualizadoEmIso": "2026-12-14T00:44:17-03:00",
+    "atualizadoEmBr": "14/12/2026 00:44:17",
     "totalRegistros": 29
   },
   "totais": {
-    "inicial": 56306998.0,
     "empenhado": 139070810.43,
-    "atualizada": 164484135.0,
     "ploa": 25560387.0,
-    "liquidado": 78804201.81,
     "pago": 76873251.34,
-    "autografo": 86781384.0
+    "autografo": 86781384.0,
+    "inicial": 56306998.0,
+    "atualizada": 164484135.0,
+    "liquidado": 78804201.81
   },
   "adctArt42": {
     "norma": "Art. 42 do ADCT (CF/1988, redacao EC 89/2015 - vigente ate 05/10/2028)",
@@ -156,15 +156,6 @@
       "pago": 1466649.27
     },
     {
-      "uoCod": "53207",
-      "uoLabel": "Superintendência do Desenvolvimento do Centro-Oeste - SUDECO",
-      "inicial": 300000.0,
-      "atualizada": 300000.0,
-      "empenhado": 300000.0,
-      "liquidado": 0.0,
-      "pago": 0.0
-    },
-    {
       "uoCod": "53101",
       "uoLabel": "Ministério da Integração e do Desenvolvimento Regional - Administração Direta",
       "inicial": 34100596.0,
@@ -181,6 +172,15 @@
       "empenhado": 109960313.72,
       "liquidado": 70521948.94,
       "pago": 68637242.32
+    },
+    {
+      "uoCod": "53207",
+      "uoLabel": "Superintendência do Desenvolvimento do Centro-Oeste - SUDECO",
+      "inicial": 300000.0,
+      "atualizada": 300000.0,
+      "empenhado": 300000.0,
+      "liquidado": 0.0,
+      "pago": 0.0
     }
   ],
   "itens": [

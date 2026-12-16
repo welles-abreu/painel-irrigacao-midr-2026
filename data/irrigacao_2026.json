@@ -4,18 +4,18 @@
     "subfuncao": "607 - Irrigacao",
     "fonte": "SIOP / Dados Abertos do Orcamento Federal (SPARQL)",
     "endpoint": "https://www1.siop.planejamento.gov.br/sparql/",
-    "atualizadoEmIso": "2026-12-15T06:59:33-03:00",
-    "atualizadoEmBr": "15/12/2026 06:59:33",
+    "atualizadoEmIso": "2026-12-16T02:53:04-03:00",
+    "atualizadoEmBr": "16/12/2026 02:53:04",
     "totalRegistros": 29
   },
   "totais": {
-    "inicial": 56306998.0,
-    "liquidado": 78804201.81,
-    "empenhado": 139070810.43,
     "ploa": 25560387.0,
-    "pago": 76873251.34,
+    "liquidado": 78805742.03,
+    "autografo": 86781384.0,
+    "empenhado": 138840442.01,
+    "inicial": 56306998.0,
     "atualizada": 164484135.0,
-    "autografo": 86781384.0
+    "pago": 76873360.58
   },
   "adctArt42": {
     "norma": "Art. 42 do ADCT (CF/1988, redacao EC 89/2015 - vigente ate 05/10/2028)",
@@ -68,37 +68,37 @@
     },
     "empenhado": {
       "base": "empenhado",
-      "totalGeral": 139070810.43,
-      "totalRegionalizado": 121613652.70,
+      "totalGeral": 138840442.01,
+      "totalRegionalizado": 121595426.68,
       "nordeste": {
-        "valor": 104088322.04,
+        "valor": 104070096.02,
         "minimoPct": 50.0,
-        "pctSobreTotalGeral": 74.85,
+        "pctSobreTotalGeral": 74.96,
         "atendeTotalGeral": true,
-        "diferencaValorTotalGeral": 34552916.82,
+        "diferencaValorTotalGeral": 34649875.02,
         "pctSobreRegionalizado": 85.59,
         "atendeRegionalizado": true
       },
       "centroOeste": {
         "valor": 17525330.66,
         "minimoPct": 20.0,
-        "pctSobreTotalGeral": 12.60,
+        "pctSobreTotalGeral": 12.62,
         "atendeTotalGeral": false,
-        "diferencaValorTotalGeral": -10288831.43,
+        "diferencaValorTotalGeral": -10242757.74,
         "pctSobreRegionalizado": 14.41,
         "atendeRegionalizado": false
       }
     },
     "pago": {
       "base": "pago",
-      "totalGeral": 76873251.34,
+      "totalGeral": 76873360.58,
       "totalRegionalizado": 68759435.05,
       "nordeste": {
         "valor": 68206483.20,
         "minimoPct": 50.0,
         "pctSobreTotalGeral": 88.73,
         "atendeTotalGeral": true,
-        "diferencaValorTotalGeral": 29769857.53,
+        "diferencaValorTotalGeral": 29769802.91,
         "pctSobreRegionalizado": 99.20,
         "atendeRegionalizado": true
       },
@@ -107,7 +107,7 @@
         "minimoPct": 20.0,
         "pctSobreTotalGeral": 0.72,
         "atendeTotalGeral": false,
-        "diferencaValorTotalGeral": -14821698.42,
+        "diferencaValorTotalGeral": -14821720.27,
         "pctSobreRegionalizado": 0.80,
         "atendeRegionalizado": false
       }
@@ -130,9 +130,9 @@
       "autografo": 26034415.0,
       "inicial": 26034415.0,
       "atualizada": 23994498.0,
-      "empenhado": 17457157.73,
-      "liquidado": 8133324.18,
-      "pago": 8113816.29
+      "empenhado": 17245015.33,
+      "liquidado": 8133431.22,
+      "pago": 8113925.53
     },
     {
       "regiao": "Nordeste",
@@ -140,20 +140,20 @@
       "autografo": 43390692.0,
       "inicial": 12916306.0,
       "atualizada": 107592810.0,
-      "empenhado": 104088322.04,
-      "liquidado": 70117925.78,
+      "empenhado": 104070096.02,
+      "liquidado": 70119358.96,
       "pago": 68206483.20
     }
   ],
   "unidadesOrcamentarias": [
     {
-      "uoCod": "53101",
-      "uoLabel": "Ministério da Integração e do Desenvolvimento Regional - Administração Direta",
-      "inicial": 34100596.0,
-      "atualizada": 46296119.0,
-      "empenhado": 25869195.92,
-      "liquidado": 6769359.75,
-      "pago": 6769359.75
+      "uoCod": "53201",
+      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
+      "inicial": 18574717.0,
+      "atualizada": 114860321.0,
+      "empenhado": 109729945.30,
+      "liquidado": 70523489.16,
+      "pago": 68637351.56
     },
     {
       "uoCod": "53204",
@@ -165,6 +165,15 @@
       "pago": 1466649.27
     },
     {
+      "uoCod": "53101",
+      "uoLabel": "Ministério da Integração e do Desenvolvimento Regional - Administração Direta",
+      "inicial": 34100596.0,
+      "atualizada": 46296119.0,
+      "empenhado": 25869195.92,
+      "liquidado": 6769359.75,
+      "pago": 6769359.75
+    },
+    {
       "uoCod": "53207",
       "uoLabel": "Superintendência do Desenvolvimento do Centro-Oeste - SUDECO",
       "inicial": 300000.0,
@@ -172,15 +181,6 @@
       "empenhado": 300000.0,
       "liquidado": 0.0,
       "pago": 0.0
-    },
-    {
-      "uoCod": "53201",
-      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
-      "inicial": 18574717.0,
-      "atualizada": 114860321.0,
-      "empenhado": 109960313.72,
-      "liquidado": 70521948.94,
-      "pago": 68637242.32
     }
   ],
   "itens": [
@@ -202,7 +202,7 @@
       "inicial": 8562830.0,
       "atualizada": 103183145.0,
       "empenhado": 99683144.44,
-      "liquidado": 69525379.86,
+      "liquidado": 69526813.04,
       "pago": 67671585.14
     },
     {
@@ -369,8 +369,8 @@
       "autografo": 2482976.0,
       "inicial": 2482976.0,
       "atualizada": 1482976.0,
-      "empenhado": 1482976.0,
-      "liquidado": 413661.27,
+      "empenhado": 1270926.0,
+      "liquidado": 413768.31,
       "pago": 408906.37
     },
     {
@@ -495,7 +495,7 @@
       "autografo": 1000000.0,
       "inicial": 1000000.0,
       "atualizada": 1000000.0,
-      "empenhado": 1000000.0,
+      "empenhado": 981773.98,
       "liquidado": 74976.66,
       "pago": 74976.66
     },
@@ -558,9 +558,9 @@
       "autografo": 500000.0,
       "inicial": 500000.0,
       "atualizada": 500000.0,
-      "empenhado": 499993.4,
+      "empenhado": 499901.0,
       "liquidado": 155377.29,
-      "pago": 149272.87
+      "pago": 149382.11
     },
     {
       "uoCod": "53201",
@@ -672,27 +672,6 @@
       "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
       "progCod": "2321",
       "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
-      "acCod": "1692",
-      "acLabel": "Implantação do Projeto Público de Irrigação Salitre com 25.323 ha no Estado da Bahia",
-      "stCod": "0029",
-      "stLabel": "No Estado da Bahia",
-      "regiao": "Nordeste",
-      "gndCod": "4",
-      "gndLabel": "Investimentos",
-      "rpCod": "2",
-      "ploa": 100000.0,
-      "autografo": 100000.0,
-      "inicial": 100000.0,
-      "atualizada": 100000.0,
-      "empenhado": 100000.0,
-      "liquidado": 0.0,
-      "pago": 0.0
-    },
-    {
-      "uoCod": "53201",
-      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
-      "progCod": "2321",
-      "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
       "acCod": "140C",
       "acLabel": "Implantação dos Projetos Públicos de Irrigação do Canal do Sertão Alagoano com 13.579 ha no Estado de Alagoas",
       "stCod": "0027",
@@ -708,6 +687,27 @@
       "empenhado": 100000.0,
       "liquidado": 3839.72,
       "pago": 3839.72
+    },
+    {
+      "uoCod": "53201",
+      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
+      "progCod": "2321",
+      "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
+      "acCod": "1692",
+      "acLabel": "Implantação do Projeto Público de Irrigação Salitre com 25.323 ha no Estado da Bahia",
+      "stCod": "0029",
+      "stLabel": "No Estado da Bahia",
+      "regiao": "Nordeste",
+      "gndCod": "4",
+      "gndLabel": "Investimentos",
+      "rpCod": "2",
+      "ploa": 100000.0,
+      "autografo": 100000.0,
+      "inicial": 100000.0,
+      "atualizada": 100000.0,
+      "empenhado": 100000.0,
+      "liquidado": 0.0,
+      "pago": 0.0
     },
     {
       "uoCod": "53101",

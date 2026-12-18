@@ -4,17 +4,17 @@ window.IRRIGACAO_DATA = {
     "subfuncao": "607 - Irrigacao",
     "fonte": "SIOP / Dados Abertos do Orcamento Federal (SPARQL)",
     "endpoint": "https://www1.siop.planejamento.gov.br/sparql/",
-    "atualizadoEmIso": "2026-12-17T14:53:50-03:00",
-    "atualizadoEmBr": "17/12/2026 14:53:50",
+    "atualizadoEmIso": "2026-12-18T14:40:05-03:00",
+    "atualizadoEmBr": "18/12/2026 14:40:05",
     "totalRegistros": 29
   },
   "totais": {
-    "empenhado": 138823338.51,
     "autografo": 86781384.0,
-    "inicial": 56306998.0,
-    "liquidado": 86430371.45,
+    "liquidado": 90548907.70,
+    "pago": 76884519.02,
+    "empenhado": 134739815.62,
     "atualizada": 164484135.0,
-    "pago": 76877350.94,
+    "inicial": 56306998.0,
     "ploa": 25560387.0
   },
   "adctArt42": {
@@ -68,37 +68,37 @@ window.IRRIGACAO_DATA = {
     },
     "empenhado": {
       "base": "empenhado",
-      "totalGeral": 138823338.51,
-      "totalRegionalizado": 121578273.18,
+      "totalGeral": 134739815.62,
+      "totalRegionalizado": 117494750.29,
       "nordeste": {
         "valor": 104052942.52,
         "minimoPct": 50.0,
-        "pctSobreTotalGeral": 74.95,
+        "pctSobreTotalGeral": 77.23,
         "atendeTotalGeral": true,
-        "diferencaValorTotalGeral": 34641273.26,
-        "pctSobreRegionalizado": 85.59,
+        "diferencaValorTotalGeral": 36683034.71,
+        "pctSobreRegionalizado": 88.56,
         "atendeRegionalizado": true
       },
       "centroOeste": {
-        "valor": 17525330.66,
+        "valor": 13441807.77,
         "minimoPct": 20.0,
-        "pctSobreTotalGeral": 12.62,
+        "pctSobreTotalGeral": 9.98,
         "atendeTotalGeral": false,
-        "diferencaValorTotalGeral": -10239337.04,
-        "pctSobreRegionalizado": 14.41,
+        "diferencaValorTotalGeral": -13506155.35,
+        "pctSobreRegionalizado": 11.44,
         "atendeRegionalizado": false
       }
     },
     "pago": {
       "base": "pago",
-      "totalGeral": 76877350.94,
+      "totalGeral": 76884519.02,
       "totalRegionalizado": 68760732.83,
       "nordeste": {
         "valor": 68207780.98,
         "minimoPct": 50.0,
-        "pctSobreTotalGeral": 88.72,
+        "pctSobreTotalGeral": 88.71,
         "atendeTotalGeral": true,
-        "diferencaValorTotalGeral": 29769105.51,
+        "diferencaValorTotalGeral": 29765521.47,
         "pctSobreRegionalizado": 99.20,
         "atendeRegionalizado": true
       },
@@ -107,7 +107,7 @@ window.IRRIGACAO_DATA = {
         "minimoPct": 20.0,
         "pctSobreTotalGeral": 0.72,
         "atendeTotalGeral": false,
-        "diferencaValorTotalGeral": -14822518.34,
+        "diferencaValorTotalGeral": -14823951.95,
         "pctSobreRegionalizado": 0.80,
         "atendeRegionalizado": false
       }
@@ -120,7 +120,7 @@ window.IRRIGACAO_DATA = {
       "autografo": 17356277.0,
       "inicial": 17356277.0,
       "atualizada": 32896827.0,
-      "empenhado": 17525330.66,
+      "empenhado": 13441807.77,
       "liquidado": 552951.85,
       "pago": 552951.85
     },
@@ -131,8 +131,8 @@ window.IRRIGACAO_DATA = {
       "inicial": 26034415.0,
       "atualizada": 23994498.0,
       "empenhado": 17245065.33,
-      "liquidado": 8142366.18,
-      "pago": 8116618.11
+      "liquidado": 8143075.71,
+      "pago": 8123786.19
     },
     {
       "regiao": "Nordeste",
@@ -141,37 +141,19 @@ window.IRRIGACAO_DATA = {
       "inicial": 12916306.0,
       "atualizada": 107592810.0,
       "empenhado": 104052942.52,
-      "liquidado": 77735053.42,
+      "liquidado": 81852880.14,
       "pago": 68207780.98
     }
   ],
   "unidadesOrcamentarias": [
-    {
-      "uoCod": "53204",
-      "uoLabel": "Departamento Nacional de Obras Contra as Secas - DNOCS",
-      "inicial": 3331685.0,
-      "atualizada": 3027695.0,
-      "empenhado": 2941300.79,
-      "liquidado": 1519606.08,
-      "pago": 1466785.09
-    },
-    {
-      "uoCod": "53101",
-      "uoLabel": "Ministério da Integração e do Desenvolvimento Regional - Administração Direta",
-      "inicial": 34100596.0,
-      "atualizada": 46296119.0,
-      "empenhado": 25869195.92,
-      "liquidado": 6769359.75,
-      "pago": 6769359.75
-    },
     {
       "uoCod": "53201",
       "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
       "inicial": 18574717.0,
       "atualizada": 114860321.0,
       "empenhado": 109712841.80,
-      "liquidado": 78141405.62,
-      "pago": 68641206.10
+      "liquidado": 82259941.87,
+      "pago": 68641797.04
     },
     {
       "uoCod": "53207",
@@ -181,6 +163,24 @@ window.IRRIGACAO_DATA = {
       "empenhado": 300000.0,
       "liquidado": 0.0,
       "pago": 0.0
+    },
+    {
+      "uoCod": "53101",
+      "uoLabel": "Ministério da Integração e do Desenvolvimento Regional - Administração Direta",
+      "inicial": 34100596.0,
+      "atualizada": 46296119.0,
+      "empenhado": 21785673.03,
+      "liquidado": 6769359.75,
+      "pago": 6769359.75
+    },
+    {
+      "uoCod": "53204",
+      "uoLabel": "Departamento Nacional de Obras Contra as Secas - DNOCS",
+      "inicial": 3331685.0,
+      "atualizada": 3027695.0,
+      "empenhado": 2941300.79,
+      "liquidado": 1519606.08,
+      "pago": 1473362.23
     }
   ],
   "itens": [
@@ -202,7 +202,7 @@ window.IRRIGACAO_DATA = {
       "inicial": 8562830.0,
       "atualizada": 103183145.0,
       "empenhado": 99683144.44,
-      "liquidado": 77068036.14,
+      "liquidado": 81185862.86,
       "pago": 67672775.88
     },
     {
@@ -222,7 +222,7 @@ window.IRRIGACAO_DATA = {
       "autografo": 12827366.0,
       "inicial": 12827366.0,
       "atualizada": 21086010.0,
-      "empenhado": 12360038.66,
+      "empenhado": 8276515.77,
       "liquidado": 508000.0,
       "pago": 508000.0
     },
@@ -370,8 +370,8 @@ window.IRRIGACAO_DATA = {
       "inicial": 2482976.0,
       "atualizada": 1482976.0,
       "empenhado": 1270976.0,
-      "liquidado": 414040.31,
-      "pago": 408959.89
+      "liquidado": 414749.84,
+      "pago": 409443.79
     },
     {
       "uoCod": "53201",
@@ -434,7 +434,7 @@ window.IRRIGACAO_DATA = {
       "atualizada": 1260261.0,
       "empenhado": 1260261.0,
       "liquidado": 1140614.07,
-      "pago": 1134036.93
+      "pago": 1140614.07
     },
     {
       "uoCod": "53201",
@@ -462,27 +462,6 @@ window.IRRIGACAO_DATA = {
       "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
       "progCod": "2321",
       "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
-      "acCod": "21DJ",
-      "acLabel": "Estudos e Projetos para Implantação de Projetos Públicos de Irrigação",
-      "stCod": "0001",
-      "stLabel": "Nacional",
-      "regiao": "Nacional",
-      "gndCod": "4",
-      "gndLabel": "Investimentos",
-      "rpCod": "2",
-      "ploa": 1000000.0,
-      "autografo": 1000000.0,
-      "inicial": 1000000.0,
-      "atualizada": 1000000.0,
-      "empenhado": 999999.89,
-      "liquidado": 90022.75,
-      "pago": 81374.18
-    },
-    {
-      "uoCod": "53201",
-      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
-      "progCod": "2321",
-      "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
       "acCod": "5260",
       "acLabel": "Implantação do Projeto Público de Irrigação Pontal",
       "stCod": "0026",
@@ -498,6 +477,27 @@ window.IRRIGACAO_DATA = {
       "empenhado": 981773.98,
       "liquidado": 147742.42,
       "pago": 74976.66
+    },
+    {
+      "uoCod": "53201",
+      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
+      "progCod": "2321",
+      "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
+      "acCod": "21DJ",
+      "acLabel": "Estudos e Projetos para Implantação de Projetos Públicos de Irrigação",
+      "stCod": "0001",
+      "stLabel": "Nacional",
+      "regiao": "Nacional",
+      "gndCod": "4",
+      "gndLabel": "Investimentos",
+      "rpCod": "2",
+      "ploa": 1000000.0,
+      "autografo": 1000000.0,
+      "inicial": 1000000.0,
+      "atualizada": 1000000.0,
+      "empenhado": 999999.89,
+      "liquidado": 90022.75,
+      "pago": 81374.18
     },
     {
       "uoCod": "53101",
@@ -560,7 +560,7 @@ window.IRRIGACAO_DATA = {
       "atualizada": 500000.0,
       "empenhado": 499901.0,
       "liquidado": 157327.29,
-      "pago": 151885.35
+      "pago": 151992.39
     },
     {
       "uoCod": "53201",
@@ -651,27 +651,6 @@ window.IRRIGACAO_DATA = {
       "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
       "progCod": "2321",
       "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
-      "acCod": "140C",
-      "acLabel": "Implantação dos Projetos Públicos de Irrigação do Canal do Sertão Alagoano com 13.579 ha no Estado de Alagoas",
-      "stCod": "0027",
-      "stLabel": "No Estado de Alagoas",
-      "regiao": "Nordeste",
-      "gndCod": "4",
-      "gndLabel": "Investimentos",
-      "rpCod": "2",
-      "ploa": 100000.0,
-      "autografo": 100000.0,
-      "inicial": 100000.0,
-      "atualizada": 100000.0,
-      "empenhado": 100000.0,
-      "liquidado": 3839.72,
-      "pago": 3839.72
-    },
-    {
-      "uoCod": "53201",
-      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
-      "progCod": "2321",
-      "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
       "acCod": "1692",
       "acLabel": "Implantação do Projeto Público de Irrigação Salitre com 25.323 ha no Estado da Bahia",
       "stCod": "0029",
@@ -687,6 +666,27 @@ window.IRRIGACAO_DATA = {
       "empenhado": 100000.0,
       "liquidado": 0.0,
       "pago": 0.0
+    },
+    {
+      "uoCod": "53201",
+      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
+      "progCod": "2321",
+      "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
+      "acCod": "140C",
+      "acLabel": "Implantação dos Projetos Públicos de Irrigação do Canal do Sertão Alagoano com 13.579 ha no Estado de Alagoas",
+      "stCod": "0027",
+      "stLabel": "No Estado de Alagoas",
+      "regiao": "Nordeste",
+      "gndCod": "4",
+      "gndLabel": "Investimentos",
+      "rpCod": "2",
+      "ploa": 100000.0,
+      "autografo": 100000.0,
+      "inicial": 100000.0,
+      "atualizada": 100000.0,
+      "empenhado": 100000.0,
+      "liquidado": 3839.72,
+      "pago": 3839.72
     },
     {
       "uoCod": "53201",

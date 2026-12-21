@@ -4,17 +4,17 @@ window.IRRIGACAO_DATA = {
     "subfuncao": "607 - Irrigacao",
     "fonte": "SIOP / Dados Abertos do Orcamento Federal (SPARQL)",
     "endpoint": "https://www1.siop.planejamento.gov.br/sparql/",
-    "atualizadoEmIso": "2026-12-20T14:13:29-03:00",
-    "atualizadoEmBr": "20/12/2026 14:13:29",
+    "atualizadoEmIso": "2026-12-21T18:00:38-03:00",
+    "atualizadoEmBr": "21/12/2026 18:00:38",
     "totalRegistros": 29
   },
   "totais": {
-    "liquidado": 106459200.15,
-    "ploa": 25560387.0,
-    "autografo": 86781384.0,
     "atualizada": 164125725.0,
-    "pago": 76893185.92,
+    "liquidado": 106528103.34,
     "inicial": 56306998.0,
+    "autografo": 86781384.0,
+    "ploa": 25560387.0,
+    "pago": 76893185.92,
     "empenhado": 134752397.57
   },
   "adctArt42": {
@@ -141,11 +141,20 @@ window.IRRIGACAO_DATA = {
       "inicial": 12916306.0,
       "atualizada": 107588323.0,
       "empenhado": 104052942.52,
-      "liquidado": 97724663.06,
+      "liquidado": 97793566.25,
       "pago": 68209872.59
     }
   ],
   "unidadesOrcamentarias": [
+    {
+      "uoCod": "53201",
+      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
+      "inicial": 18574717.0,
+      "atualizada": 114860321.0,
+      "empenhado": 109623446.54,
+      "liquidado": 98239137.51,
+      "pago": 68650463.94
+    },
     {
       "uoCod": "53207",
       "uoLabel": "Superintendência do Desenvolvimento do Centro-Oeste - SUDECO",
@@ -156,24 +165,6 @@ window.IRRIGACAO_DATA = {
       "pago": 0.0
     },
     {
-      "uoCod": "53101",
-      "uoLabel": "Ministério da Integração e do Desenvolvimento Regional - Administração Direta",
-      "inicial": 34100596.0,
-      "atualizada": 46024102.0,
-      "empenhado": 21887650.24,
-      "liquidado": 6769359.75,
-      "pago": 6769359.75
-    },
-    {
-      "uoCod": "53201",
-      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
-      "inicial": 18574717.0,
-      "atualizada": 114860321.0,
-      "empenhado": 109623446.54,
-      "liquidado": 98170234.32,
-      "pago": 68650463.94
-    },
-    {
       "uoCod": "53204",
       "uoLabel": "Departamento Nacional de Obras Contra as Secas - DNOCS",
       "inicial": 3331685.0,
@@ -181,6 +172,15 @@ window.IRRIGACAO_DATA = {
       "empenhado": 2941300.79,
       "liquidado": 1519606.08,
       "pago": 1473362.23
+    },
+    {
+      "uoCod": "53101",
+      "uoLabel": "Ministério da Integração e do Desenvolvimento Regional - Administração Direta",
+      "inicial": 34100596.0,
+      "atualizada": 46024102.0,
+      "empenhado": 21887650.24,
+      "liquidado": 6769359.75,
+      "pago": 6769359.75
     }
   ],
   "itens": [
@@ -202,7 +202,7 @@ window.IRRIGACAO_DATA = {
       "inicial": 8562830.0,
       "atualizada": 103183145.0,
       "empenhado": 99683144.44,
-      "liquidado": 97057645.78,
+      "liquidado": 97126548.97,
       "pago": 67673161.89
     },
     {
@@ -462,27 +462,6 @@ window.IRRIGACAO_DATA = {
       "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
       "progCod": "2321",
       "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
-      "acCod": "5260",
-      "acLabel": "Implantação do Projeto Público de Irrigação Pontal",
-      "stCod": "0026",
-      "stLabel": "No Estado de Pernambuco",
-      "regiao": "Nordeste",
-      "gndCod": "4",
-      "gndLabel": "Investimentos",
-      "rpCod": "2",
-      "ploa": 1000000.0,
-      "autografo": 1000000.0,
-      "inicial": 1000000.0,
-      "atualizada": 1000000.0,
-      "empenhado": 981773.98,
-      "liquidado": 147742.42,
-      "pago": 74976.66
-    },
-    {
-      "uoCod": "53201",
-      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
-      "progCod": "2321",
-      "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
       "acCod": "21DJ",
       "acLabel": "Estudos e Projetos para Implantação de Projetos Públicos de Irrigação",
       "stCod": "0001",
@@ -498,6 +477,27 @@ window.IRRIGACAO_DATA = {
       "empenhado": 999999.89,
       "liquidado": 90022.75,
       "pago": 83678.47
+    },
+    {
+      "uoCod": "53201",
+      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
+      "progCod": "2321",
+      "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
+      "acCod": "5260",
+      "acLabel": "Implantação do Projeto Público de Irrigação Pontal",
+      "stCod": "0026",
+      "stLabel": "No Estado de Pernambuco",
+      "regiao": "Nordeste",
+      "gndCod": "4",
+      "gndLabel": "Investimentos",
+      "rpCod": "2",
+      "ploa": 1000000.0,
+      "autografo": 1000000.0,
+      "inicial": 1000000.0,
+      "atualizada": 1000000.0,
+      "empenhado": 981773.98,
+      "liquidado": 147742.42,
+      "pago": 74976.66
     },
     {
       "uoCod": "53101",
@@ -630,6 +630,27 @@ window.IRRIGACAO_DATA = {
       "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
       "progCod": "2321",
       "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
+      "acCod": "140C",
+      "acLabel": "Implantação dos Projetos Públicos de Irrigação do Canal do Sertão Alagoano com 13.579 ha no Estado de Alagoas",
+      "stCod": "0027",
+      "stLabel": "No Estado de Alagoas",
+      "regiao": "Nordeste",
+      "gndCod": "4",
+      "gndLabel": "Investimentos",
+      "rpCod": "2",
+      "ploa": 100000.0,
+      "autografo": 100000.0,
+      "inicial": 100000.0,
+      "atualizada": 100000.0,
+      "empenhado": 100000.0,
+      "liquidado": 3839.72,
+      "pago": 3839.72
+    },
+    {
+      "uoCod": "53201",
+      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
+      "progCod": "2321",
+      "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
       "acCod": "1692",
       "acLabel": "Implantação do Projeto Público de Irrigação Salitre com 25.323 ha no Estado da Bahia",
       "stCod": "0029",
@@ -666,27 +687,6 @@ window.IRRIGACAO_DATA = {
       "empenhado": 82846.5,
       "liquidado": 25062.82,
       "pago": 22772.28
-    },
-    {
-      "uoCod": "53201",
-      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
-      "progCod": "2321",
-      "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
-      "acCod": "140C",
-      "acLabel": "Implantação dos Projetos Públicos de Irrigação do Canal do Sertão Alagoano com 13.579 ha no Estado de Alagoas",
-      "stCod": "0027",
-      "stLabel": "No Estado de Alagoas",
-      "regiao": "Nordeste",
-      "gndCod": "4",
-      "gndLabel": "Investimentos",
-      "rpCod": "2",
-      "ploa": 100000.0,
-      "autografo": 100000.0,
-      "inicial": 100000.0,
-      "atualizada": 100000.0,
-      "empenhado": 100000.0,
-      "liquidado": 3839.72,
-      "pago": 3839.72
     },
     {
       "uoCod": "53204",

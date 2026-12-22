@@ -4,18 +4,18 @@ window.IRRIGACAO_DATA = {
     "subfuncao": "607 - Irrigacao",
     "fonte": "SIOP / Dados Abertos do Orcamento Federal (SPARQL)",
     "endpoint": "https://www1.siop.planejamento.gov.br/sparql/",
-    "atualizadoEmIso": "2026-12-21T18:00:38-03:00",
-    "atualizadoEmBr": "21/12/2026 18:00:38",
+    "atualizadoEmIso": "2026-12-22T16:13:49-03:00",
+    "atualizadoEmBr": "22/12/2026 16:13:49",
     "totalRegistros": 29
   },
   "totais": {
     "atualizada": 164125725.0,
-    "liquidado": 106528103.34,
-    "inicial": 56306998.0,
+    "pago": 76900167.88,
+    "empenhado": 139482071.12,
     "autografo": 86781384.0,
     "ploa": 25560387.0,
-    "pago": 76893185.92,
-    "empenhado": 134752397.57
+    "inicial": 56306998.0,
+    "liquidado": 106539969.34
   },
   "adctArt42": {
     "norma": "Art. 42 do ADCT (CF/1988, redacao EC 89/2015 - vigente ate 05/10/2028)",
@@ -68,47 +68,47 @@ window.IRRIGACAO_DATA = {
     },
     "empenhado": {
       "base": "empenhado",
-      "totalGeral": 134752397.57,
-      "totalRegionalizado": 117494750.29,
+      "totalGeral": 139482071.12,
+      "totalRegionalizado": 122135028.58,
       "nordeste": {
-        "valor": 104052942.52,
+        "valor": 104052943.08,
         "minimoPct": 50.0,
-        "pctSobreTotalGeral": 77.22,
+        "pctSobreTotalGeral": 74.60,
         "atendeTotalGeral": true,
-        "diferencaValorTotalGeral": 36676743.74,
-        "pctSobreRegionalizado": 88.56,
+        "diferencaValorTotalGeral": 34311907.52,
+        "pctSobreRegionalizado": 85.20,
         "atendeRegionalizado": true
       },
       "centroOeste": {
-        "valor": 13441807.77,
+        "valor": 18082085.50,
         "minimoPct": 20.0,
-        "pctSobreTotalGeral": 9.98,
+        "pctSobreTotalGeral": 12.96,
         "atendeTotalGeral": false,
-        "diferencaValorTotalGeral": -13508671.74,
-        "pctSobreRegionalizado": 11.44,
+        "diferencaValorTotalGeral": -9814328.72,
+        "pctSobreRegionalizado": 14.80,
         "atendeRegionalizado": false
       }
     },
     "pago": {
       "base": "pago",
-      "totalGeral": 76893185.92,
-      "totalRegionalizado": 68762824.44,
+      "totalGeral": 76900167.88,
+      "totalRegionalizado": 68763860.89,
       "nordeste": {
-        "valor": 68209872.59,
+        "valor": 68210199.51,
         "minimoPct": 50.0,
-        "pctSobreTotalGeral": 88.71,
+        "pctSobreTotalGeral": 88.70,
         "atendeTotalGeral": true,
-        "diferencaValorTotalGeral": 29763279.63,
-        "pctSobreRegionalizado": 99.20,
+        "diferencaValorTotalGeral": 29760115.57,
+        "pctSobreRegionalizado": 99.19,
         "atendeRegionalizado": true
       },
       "centroOeste": {
-        "valor": 552951.85,
+        "valor": 553661.38,
         "minimoPct": 20.0,
         "pctSobreTotalGeral": 0.72,
         "atendeTotalGeral": false,
-        "diferencaValorTotalGeral": -14825685.33,
-        "pctSobreRegionalizado": 0.80,
+        "diferencaValorTotalGeral": -14826372.20,
+        "pctSobreRegionalizado": 0.81,
         "atendeRegionalizado": false
       }
     }
@@ -120,9 +120,9 @@ window.IRRIGACAO_DATA = {
       "autografo": 17356277.0,
       "inicial": 17356277.0,
       "atualizada": 32812824.0,
-      "empenhado": 13441807.77,
+      "empenhado": 18082085.50,
       "liquidado": 553661.38,
-      "pago": 552951.85
+      "pago": 553661.38
     },
     {
       "regiao": "Nacional",
@@ -130,9 +130,9 @@ window.IRRIGACAO_DATA = {
       "autografo": 26034415.0,
       "inicial": 26034415.0,
       "atualizada": 23724578.0,
-      "empenhado": 17257647.28,
-      "liquidado": 8180875.71,
-      "pago": 8130361.48
+      "empenhado": 17347042.54,
+      "liquidado": 8191524.53,
+      "pago": 8136306.99
     },
     {
       "regiao": "Nordeste",
@@ -140,20 +140,20 @@ window.IRRIGACAO_DATA = {
       "autografo": 43390692.0,
       "inicial": 12916306.0,
       "atualizada": 107588323.0,
-      "empenhado": 104052942.52,
-      "liquidado": 97793566.25,
-      "pago": 68209872.59
+      "empenhado": 104052943.08,
+      "liquidado": 97794783.43,
+      "pago": 68210199.51
     }
   ],
   "unidadesOrcamentarias": [
     {
-      "uoCod": "53201",
-      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
-      "inicial": 18574717.0,
-      "atualizada": 114860321.0,
-      "empenhado": 109623446.54,
-      "liquidado": 98239137.51,
-      "pago": 68650463.94
+      "uoCod": "53204",
+      "uoLabel": "Departamento Nacional de Obras Contra as Secas - DNOCS",
+      "inicial": 3331685.0,
+      "atualizada": 2941302.0,
+      "empenhado": 2941300.79,
+      "liquidado": 1519606.08,
+      "pago": 1473362.23
     },
     {
       "uoCod": "53207",
@@ -165,20 +165,20 @@ window.IRRIGACAO_DATA = {
       "pago": 0.0
     },
     {
-      "uoCod": "53204",
-      "uoLabel": "Departamento Nacional de Obras Contra as Secas - DNOCS",
-      "inicial": 3331685.0,
-      "atualizada": 2941302.0,
-      "empenhado": 2941300.79,
-      "liquidado": 1519606.08,
-      "pago": 1473362.23
+      "uoCod": "53201",
+      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
+      "inicial": 18574717.0,
+      "atualizada": 114860321.0,
+      "empenhado": 109712842.36,
+      "liquidado": 98251003.51,
+      "pago": 68657445.90
     },
     {
       "uoCod": "53101",
       "uoLabel": "Ministério da Integração e do Desenvolvimento Regional - Administração Direta",
       "inicial": 34100596.0,
       "atualizada": 46024102.0,
-      "empenhado": 21887650.24,
+      "empenhado": 26527927.97,
       "liquidado": 6769359.75,
       "pago": 6769359.75
     }
@@ -201,9 +201,9 @@ window.IRRIGACAO_DATA = {
       "autografo": 8562830.0,
       "inicial": 8562830.0,
       "atualizada": 103183145.0,
-      "empenhado": 99683144.44,
-      "liquidado": 97126548.97,
-      "pago": 67673161.89
+      "empenhado": 99683145.0,
+      "liquidado": 97127766.15,
+      "pago": 67673488.81
     },
     {
       "uoCod": "53101",
@@ -222,7 +222,7 @@ window.IRRIGACAO_DATA = {
       "autografo": 12827366.0,
       "inicial": 12827366.0,
       "atualizada": 21002007.0,
-      "empenhado": 8276515.77,
+      "empenhado": 12916793.5,
       "liquidado": 508000.0,
       "pago": 508000.0
     },
@@ -329,7 +329,7 @@ window.IRRIGACAO_DATA = {
       "atualizada": 2370899.0,
       "empenhado": 2370899.0,
       "liquidado": 13830.14,
-      "pago": 13120.61
+      "pago": 13830.14
     },
     {
       "uoCod": "53201",
@@ -370,8 +370,8 @@ window.IRRIGACAO_DATA = {
       "inicial": 2482976.0,
       "atualizada": 1482976.0,
       "empenhado": 1270976.0,
-      "liquidado": 414749.84,
-      "pago": 413714.79
+      "liquidado": 425002.94,
+      "pago": 413986.79
     },
     {
       "uoCod": "53201",
@@ -476,7 +476,7 @@ window.IRRIGACAO_DATA = {
       "atualizada": 1000000.0,
       "empenhado": 999999.89,
       "liquidado": 90022.75,
-      "pago": 83678.47
+      "pago": 89351.98
     },
     {
       "uoCod": "53201",
@@ -525,6 +525,27 @@ window.IRRIGACAO_DATA = {
       "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
       "progCod": "2321",
       "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
+      "acCod": "21DI",
+      "acLabel": "Regularização Ambiental e Fundiária de Projetos Públicos de Irrigação",
+      "stCod": "0001",
+      "stLabel": "Nacional",
+      "regiao": "Nacional",
+      "gndCod": "3",
+      "gndLabel": "Outras Despesas Correntes",
+      "rpCod": "2",
+      "ploa": 500000.0,
+      "autografo": 500000.0,
+      "inicial": 500000.0,
+      "atualizada": 500000.0,
+      "empenhado": 499901.0,
+      "liquidado": 195523.01,
+      "pago": 151992.39
+    },
+    {
+      "uoCod": "53201",
+      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
+      "progCod": "2321",
+      "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
       "acCod": "5314",
       "acLabel": "Implantação do Projeto Público de Irrigação Baixio de Irecê",
       "stCod": "0029",
@@ -540,27 +561,6 @@ window.IRRIGACAO_DATA = {
       "empenhado": 500000.0,
       "liquidado": 161038.51,
       "pago": 152032.08
-    },
-    {
-      "uoCod": "53201",
-      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
-      "progCod": "2321",
-      "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
-      "acCod": "21DI",
-      "acLabel": "Regularização Ambiental e Fundiária de Projetos Públicos de Irrigação",
-      "stCod": "0001",
-      "stLabel": "Nacional",
-      "regiao": "Nacional",
-      "gndCod": "3",
-      "gndLabel": "Outras Despesas Correntes",
-      "rpCod": "2",
-      "ploa": 500000.0,
-      "autografo": 500000.0,
-      "inicial": 500000.0,
-      "atualizada": 500000.0,
-      "empenhado": 410505.74,
-      "liquidado": 195127.29,
-      "pago": 151992.39
     },
     {
       "uoCod": "53101",

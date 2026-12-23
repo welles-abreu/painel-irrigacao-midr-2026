@@ -5,6 +5,12 @@ on:
     # 09:13 America/Sao_Paulo (UTC-3) = 12:13 UTC (minuto fora de pico para evitar fila :00 do GitHub)
     - cron: '13 12 * * *'
   workflow_dispatch:
+    inputs:
+      enviar_email:
+        description: 'Enviar relatório HTML (Art. 42 do ADCT) por e-mail'
+        required: false
+        default: true
+        type: boolean
 
 permissions:
   contents: write
@@ -34,3 +40,11 @@ jobs:
             git commit -m "Atualiza dados SIOP 2026 (Subfuncao 607 - MIDR) [skip actions]"
             git push
           fi
+
+      - name: Gerar relatório HTML e enviar e-mail (Art. 42 do ADCT)
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.enviar_email != false }}
+        env:
+          GMAIL_USERNAME: ${{ secrets.GMAIL_USERNAME }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: python3 scripts/enviar_email_adct.py --data-file data/irrigacao_2026.json --html-out /tmp/art42_adct_relatorio.html

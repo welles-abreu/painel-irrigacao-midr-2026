@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   atualizar-dados:
@@ -22,14 +23,36 @@ jobs:
       TZ: America/Sao_Paulo
 
     steps:
+      - name: Verificar vigência (até 01/01/2027)
+        id: vigencia
+        run: |
+          HOJE=$(date +%Y-%m-%d)
+          echo "Data atual (America/Sao_Paulo): $HOJE"
+          if [[ "$HOJE" < "2027-01-02" ]]; then
+            echo "ativo=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ativo=false" >> "$GITHUB_OUTPUT"
+            echo "Automação encerrada a partir de 02/01/2027 (hoje: $HOJE). Nenhuma atualização ou envio de e-mail será executado." | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Desativar workflow automaticamente (a partir de 02/01/2027)
+        if: ${{ steps.vigencia.outputs.ativo != 'true' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api --method PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/atualizar-siop.yml/disable" || true
+
       - name: Checkout do repositório
+        if: ${{ steps.vigencia.outputs.ativo == 'true' }}
         uses: actions/checkout@v4
 
       - name: Coletar dados atualizados do SIOP (LOA 2026 - Subfunção 607)
+        if: ${{ steps.vigencia.outputs.ativo == 'true' }}
         shell: pwsh
         run: ./fetch_siop_2026.ps1
 
       - name: Publicar dados atualizados no repositório
+        if: ${{ steps.vigencia.outputs.ativo == 'true' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -42,9 +65,14 @@ jobs:
           fi
 
       - name: Gerar relatório HTML e enviar e-mail (Art. 42 do ADCT)
-        if: ${{ github.event_name != 'workflow_dispatch' || inputs.enviar_email != false }}
+        if: ${{ steps.vigencia.outputs.ativo == 'true' }}
         env:
           GMAIL_USERNAME: ${{ secrets.GMAIL_USERNAME }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
-        run: python3 scripts/enviar_email_adct.py --data-file data/irrigacao_2026.json --html-out /tmp/art42_adct_relatorio.html
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.enviar_email }}" = "false" ]; then
+            python3 scripts/enviar_email_adct.py --data-file data/irrigacao_2026.json --html-out /tmp/art42_adct_relatorio.html --dry-run
+          else
+            python3 scripts/enviar_email_adct.py --data-file data/irrigacao_2026.json --html-out /tmp/art42_adct_relatorio.html
+          fi

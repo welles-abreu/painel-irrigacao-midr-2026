@@ -177,8 +177,10 @@ def render_html(data: dict) -> tuple[str, str, str, str]:
 
     rows_html: list[str] = []
     text_lines: list[str] = [
+        "Mensagem automática enviada por IA, favor não responder!",
+        "",
         "MIDR (Órgão 53000) • Subfunção 607 (Irrigação) • LOA 2026",
-        "2. Atendimento aos Mínimos Constitucionais — Art. 42 do ADCT",
+        "=> Atendimento aos Mínimos Constitucionais — Art. 42 do ADCT",
         f"Atualizado em: {atualizado_br} (America/Sao_Paulo) | Registros: {total_registros}",
         "",
     ]
@@ -281,12 +283,15 @@ def render_html(data: dict) -> tuple[str, str, str, str]:
 </head>
 <body style="margin:0; padding:20px; background-color:#f4f6f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937; line-height:1.5;">
   <div style="max-width:980px; margin:0 auto; background-color:#ffffff; border:1px solid #d1d5db; border-radius:8px; overflow:hidden;">
+    <div style="background-color:#fef3c7; border-bottom:1px solid #f59e0b; color:#92400e; padding:10px 24px; font-size:13px; text-align:center;">
+      <strong>Mensagem automática enviada por IA, favor não responder!</strong>
+    </div>
     <div style="background-color:#0b3c5d; color:#ffffff; padding:20px 24px;">
       <p style="margin:0 0 6px 0; font-size:12px; letter-spacing:0.6px; text-transform:uppercase; color:#cbd5e1;">
         MIDR (Órgão 53000) • Subfunção 607 (Irrigação) • LOA 2026
       </p>
       <h1 style="margin:0; font-size:20px; font-weight:bold; color:#ffffff;">
-        2. Atendimento aos Mínimos Constitucionais — Art. 42 do ADCT
+        =&gt; Atendimento aos Mínimos Constitucionais — Art. 42 do ADCT
       </h1>
       <p style="margin:8px 0 0 0; font-size:13px; color:#e2e8f0;">
         Atualizado em: <strong>{html.escape(atualizado_br)}</strong> (America/Sao_Paulo) • Fonte: SIOP / Dados Abertos do Orçamento Federal (SPARQL) • Total de registros: {html.escape(total_registros)}
@@ -344,7 +349,7 @@ def render_html(data: dict) -> tuple[str, str, str, str]:
 
     summary_md = "\n".join(
         [
-            "### 2. Atendimento aos Mínimos Constitucionais — Art. 42 do ADCT",
+            "### => Atendimento aos Mínimos Constitucionais — Art. 42 do ADCT",
             f"- **Atualizado em:** `{atualizado_br}` (America/Sao_Paulo) • **Registros:** `{total_registros}`",
             "",
             "| Etapa | Região | Total Geral | Total Regionalizado | Valor Região | % Total Geral | % Regionalizado | Superávit / Déficit (TG) |",

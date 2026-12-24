@@ -2,7 +2,7 @@ name: Atualização Diária SIOP (09h BRT)
 
 on:
   schedule:
-    # 09:13 America/Sao_Paulo (UTC-3) = 12:13 UTC (minuto fora de pico para evitar fila :00 do GitHub)
+    # Rede de segurança diária às 09:13 BRT (12:13 UTC); evita duplicidade se já houve disparo no mesmo dia
     - cron: '13 12 * * *'
   workflow_dispatch:
     inputs:
@@ -46,13 +46,29 @@ jobs:
         if: ${{ steps.vigencia.outputs.ativo == 'true' }}
         uses: actions/checkout@v4
 
-      - name: Coletar dados atualizados do SIOP (LOA 2026 - Subfunção 607)
+      - name: Verificar se já foi atualizado hoje (evita duplicidade no schedule)
+        id: dedup
         if: ${{ steps.vigencia.outputs.ativo == 'true' }}
+        run: |
+          HOJE=$(date +%Y-%m-%d)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "data/irrigacao_2026.json" ]; then
+            ULTIMA_DATA=$(python3 -c 'import json; print(str(json.load(open("data/irrigacao_2026.json", encoding="utf-8")).get("metadata", {}).get("atualizadoEmIso", ""))[:10])')
+            echo "Última atualização em data/irrigacao_2026.json: $ULTIMA_DATA | Hoje: $HOJE"
+            if [ "$ULTIMA_DATA" = "$HOJE" ]; then
+              echo "executar=false" >> "$GITHUB_OUTPUT"
+              echo "Disparo agendado ignorado: o painel e o e-mail já foram atualizados hoje ($HOJE)." | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          fi
+          echo "executar=true" >> "$GITHUB_OUTPUT"
+
+      - name: Coletar dados atualizados do SIOP (LOA 2026 - Subfunção 607)
+        if: ${{ steps.vigencia.outputs.ativo == 'true' && steps.dedup.outputs.executar == 'true' }}
         shell: pwsh
         run: ./fetch_siop_2026.ps1
 
       - name: Publicar dados atualizados no repositório
-        if: ${{ steps.vigencia.outputs.ativo == 'true' }}
+        if: ${{ steps.vigencia.outputs.ativo == 'true' && steps.dedup.outputs.executar == 'true' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -65,7 +81,7 @@ jobs:
           fi
 
       - name: Gerar relatório HTML e enviar e-mail (Art. 42 do ADCT)
-        if: ${{ steps.vigencia.outputs.ativo == 'true' }}
+        if: ${{ steps.vigencia.outputs.ativo == 'true' && steps.dedup.outputs.executar == 'true' }}
         env:
           GMAIL_USERNAME: ${{ secrets.GMAIL_USERNAME }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}

@@ -4,18 +4,18 @@
     "subfuncao": "607 - Irrigacao",
     "fonte": "SIOP / Dados Abertos do Orcamento Federal (SPARQL)",
     "endpoint": "https://www1.siop.planejamento.gov.br/sparql/",
-    "atualizadoEmIso": "2026-12-23T15:57:31-03:00",
-    "atualizadoEmBr": "23/12/2026 15:57:31",
+    "atualizadoEmIso": "2026-12-24T11:21:03-03:00",
+    "atualizadoEmBr": "24/12/2026 11:21:03",
     "totalRegistros": 29
   },
   "totais": {
-    "ploa": 25560387.0,
-    "pago": 76900221.40,
-    "inicial": 56306998.0,
-    "empenhado": 138013438.18,
-    "autografo": 86781384.0,
     "atualizada": 164125725.0,
-    "liquidado": 106768327.90
+    "pago": 76917534.23,
+    "ploa": 25560387.0,
+    "liquidado": 106787597.28,
+    "empenhado": 141608136.81,
+    "inicial": 56306998.0,
+    "autografo": 86781384.0
   },
   "adctArt42": {
     "norma": "Art. 42 do ADCT (CF/1988, redacao EC 89/2015 - vigente ate 05/10/2028)",
@@ -68,47 +68,47 @@
     },
     "empenhado": {
       "base": "empenhado",
-      "totalGeral": 138013438.18,
-      "totalRegionalizado": 120681646.01,
+      "totalGeral": 141608136.81,
+      "totalRegionalizado": 124258302.22,
       "nordeste": {
-        "valor": 104052922.17,
+        "valor": 104043962.78,
         "minimoPct": 50.0,
-        "pctSobreTotalGeral": 75.39,
+        "pctSobreTotalGeral": 73.47,
         "atendeTotalGeral": true,
-        "diferencaValorTotalGeral": 35046203.08,
-        "pctSobreRegionalizado": 86.22,
+        "diferencaValorTotalGeral": 33239894.38,
+        "pctSobreRegionalizado": 83.73,
         "atendeRegionalizado": true
       },
       "centroOeste": {
-        "valor": 16628723.84,
+        "valor": 20214339.44,
         "minimoPct": 20.0,
-        "pctSobreTotalGeral": 12.05,
+        "pctSobreTotalGeral": 14.27,
         "atendeTotalGeral": false,
-        "diferencaValorTotalGeral": -10973963.80,
-        "pctSobreRegionalizado": 13.78,
+        "diferencaValorTotalGeral": -8107287.92,
+        "pctSobreRegionalizado": 16.27,
         "atendeRegionalizado": false
       }
     },
     "pago": {
       "base": "pago",
-      "totalGeral": 76900221.40,
-      "totalRegionalizado": 68763860.89,
+      "totalGeral": 76917534.23,
+      "totalRegionalizado": 68780464.19,
       "nordeste": {
-        "valor": 68210199.51,
+        "valor": 68227537.94,
         "minimoPct": 50.0,
         "pctSobreTotalGeral": 88.70,
         "atendeTotalGeral": true,
-        "diferencaValorTotalGeral": 29760088.81,
-        "pctSobreRegionalizado": 99.19,
+        "diferencaValorTotalGeral": 29768770.82,
+        "pctSobreRegionalizado": 99.20,
         "atendeRegionalizado": true
       },
       "centroOeste": {
-        "valor": 553661.38,
+        "valor": 552926.25,
         "minimoPct": 20.0,
         "pctSobreTotalGeral": 0.72,
         "atendeTotalGeral": false,
-        "diferencaValorTotalGeral": -14826382.90,
-        "pctSobreRegionalizado": 0.81,
+        "diferencaValorTotalGeral": -14830580.60,
+        "pctSobreRegionalizado": 0.80,
         "atendeRegionalizado": false
       }
     }
@@ -120,9 +120,9 @@
       "autografo": 17356277.0,
       "inicial": 17356277.0,
       "atualizada": 32812824.0,
-      "empenhado": 16628723.84,
-      "liquidado": 661777.22,
-      "pago": 553661.38
+      "empenhado": 20214339.44,
+      "liquidado": 661042.09,
+      "pago": 552926.25
     },
     {
       "regiao": "Nacional",
@@ -130,9 +130,9 @@
       "autografo": 26034415.0,
       "inicial": 26034415.0,
       "atualizada": 23724578.0,
-      "empenhado": 17331792.17,
+      "empenhado": 17349834.59,
       "liquidado": 8282875.18,
-      "pago": 8136360.51
+      "pago": 8137070.04
     },
     {
       "regiao": "Nordeste",
@@ -140,9 +140,9 @@
       "autografo": 43390692.0,
       "inicial": 12916306.0,
       "atualizada": 107588323.0,
-      "empenhado": 104052922.17,
-      "liquidado": 97823675.50,
-      "pago": 68210199.51
+      "empenhado": 104043962.78,
+      "liquidado": 97843680.01,
+      "pago": 68227537.94
     }
   ],
   "unidadesOrcamentarias": [
@@ -156,22 +156,22 @@
       "pago": 0.0
     },
     {
-      "uoCod": "53201",
-      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
-      "inicial": 18574717.0,
-      "atualizada": 114860321.0,
-      "empenhado": 109712788.39,
-      "liquidado": 98388011.42,
-      "pago": 68657499.42
-    },
-    {
       "uoCod": "53101",
       "uoLabel": "Ministério da Integração e do Desenvolvimento Regional - Administração Direta",
       "inicial": 34100596.0,
       "atualizada": 46024102.0,
-      "empenhado": 25074566.30,
+      "empenhado": 28692181.90,
       "liquidado": 6860710.40,
       "pago": 6769359.75
+    },
+    {
+      "uoCod": "53201",
+      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
+      "inicial": 18574717.0,
+      "atualizada": 114860321.0,
+      "empenhado": 109689871.42,
+      "liquidado": 98407280.80,
+      "pago": 68674812.25
     },
     {
       "uoCod": "53204",
@@ -202,8 +202,8 @@
       "inicial": 8562830.0,
       "atualizada": 103183145.0,
       "empenhado": 99683145.0,
-      "liquidado": 97156658.22,
-      "pago": 67673488.81
+      "liquidado": 97176662.73,
+      "pago": 67681820.81
     },
     {
       "uoCod": "53101",
@@ -222,7 +222,7 @@
       "autografo": 12827366.0,
       "inicial": 12827366.0,
       "atualizada": 21002007.0,
-      "empenhado": 11381754.84,
+      "empenhado": 12094414.84,
       "liquidado": 508000.0,
       "pago": 508000.0
     },
@@ -264,7 +264,7 @@
       "autografo": 0.0,
       "inicial": 0.0,
       "atualizada": 7028848.0,
-      "empenhado": 465000.0,
+      "empenhado": 3337955.6,
       "liquidado": 0.0,
       "pago": 0.0
     },
@@ -285,7 +285,7 @@
       "autografo": 18973230.0,
       "inicial": 18973230.0,
       "atualizada": 4881261.0,
-      "empenhado": 2208395.58,
+      "empenhado": 2240395.58,
       "liquidado": 980961.95,
       "pago": 980961.95
     },
@@ -328,8 +328,8 @@
       "inicial": 2370899.0,
       "atualizada": 2370899.0,
       "empenhado": 2370899.0,
-      "liquidado": 121945.98,
-      "pago": 13830.14
+      "liquidado": 121210.85,
+      "pago": 13095.01
     },
     {
       "uoCod": "53201",
@@ -369,7 +369,7 @@
       "autografo": 2482976.0,
       "inicial": 2482976.0,
       "atualizada": 1482976.0,
-      "empenhado": 1270976.0,
+      "empenhado": 1260180.59,
       "liquidado": 425002.94,
       "pago": 414040.31
     },
@@ -537,9 +537,9 @@
       "autografo": 500000.0,
       "inicial": 500000.0,
       "atualizada": 500000.0,
-      "empenhado": 499901.0,
+      "empenhado": 496738.83,
       "liquidado": 195523.01,
-      "pago": 151992.39
+      "pago": 152701.92
     },
     {
       "uoCod": "53201",
@@ -558,9 +558,9 @@
       "autografo": 500000.0,
       "inicial": 500000.0,
       "atualizada": 500000.0,
-      "empenhado": 500000.0,
+      "empenhado": 491040.61,
       "liquidado": 161038.51,
-      "pago": 152032.08
+      "pago": 161038.51
     },
     {
       "uoCod": "53101",
@@ -630,10 +630,10 @@
       "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
       "progCod": "2321",
       "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
-      "acCod": "140C",
-      "acLabel": "Implantação dos Projetos Públicos de Irrigação do Canal do Sertão Alagoano com 13.579 ha no Estado de Alagoas",
-      "stCod": "0027",
-      "stLabel": "No Estado de Alagoas",
+      "acCod": "12FT",
+      "acLabel": "Implantação do Projeto Público de Irrigação Marrecas/Jenipapo com 1.000 ha",
+      "stCod": "0022",
+      "stLabel": "No Estado do Piauí",
       "regiao": "Nordeste",
       "gndCod": "4",
       "gndLabel": "Investimentos",
@@ -642,9 +642,9 @@
       "autografo": 100000.0,
       "inicial": 100000.0,
       "atualizada": 100000.0,
-      "empenhado": 100000.0,
-      "liquidado": 3839.72,
-      "pago": 3839.72
+      "empenhado": 82825.59,
+      "liquidado": 25062.82,
+      "pago": 22772.28
     },
     {
       "uoCod": "53201",
@@ -672,10 +672,10 @@
       "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
       "progCod": "2321",
       "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
-      "acCod": "12FT",
-      "acLabel": "Implantação do Projeto Público de Irrigação Marrecas/Jenipapo com 1.000 ha",
-      "stCod": "0022",
-      "stLabel": "No Estado do Piauí",
+      "acCod": "140C",
+      "acLabel": "Implantação dos Projetos Públicos de Irrigação do Canal do Sertão Alagoano com 13.579 ha no Estado de Alagoas",
+      "stCod": "0027",
+      "stLabel": "No Estado de Alagoas",
       "regiao": "Nordeste",
       "gndCod": "4",
       "gndLabel": "Investimentos",
@@ -684,9 +684,9 @@
       "autografo": 100000.0,
       "inicial": 100000.0,
       "atualizada": 100000.0,
-      "empenhado": 82825.59,
-      "liquidado": 25062.82,
-      "pago": 22772.28
+      "empenhado": 100000.0,
+      "liquidado": 3839.72,
+      "pago": 3839.72
     },
     {
       "uoCod": "53204",

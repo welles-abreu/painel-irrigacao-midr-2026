@@ -4,18 +4,18 @@ window.IRRIGACAO_DATA = {
     "subfuncao": "607 - Irrigacao",
     "fonte": "SIOP / Dados Abertos do Orcamento Federal (SPARQL)",
     "endpoint": "https://www1.siop.planejamento.gov.br/sparql/",
-    "atualizadoEmIso": "2026-12-25T15:40:11-03:00",
-    "atualizadoEmBr": "25/12/2026 15:40:11",
+    "atualizadoEmIso": "2026-12-26T14:38:29-03:00",
+    "atualizadoEmBr": "26/12/2026 14:38:29",
     "totalRegistros": 29
   },
   "totais": {
-    "atualizada": 164125725.0,
-    "ploa": 25560387.0,
-    "inicial": 56306998.0,
-    "pago": 76992085.64,
+    "liquidado": 107207710.71,
     "empenhado": 141364430.74,
     "autografo": 86781384.0,
-    "liquidado": 107207710.71
+    "inicial": 56306998.0,
+    "pago": 76992085.64,
+    "ploa": 25560387.0,
+    "atualizada": 164125725.0
   },
   "adctArt42": {
     "norma": "Art. 42 do ADCT (CF/1988, redacao EC 89/2015 - vigente ate 05/10/2028)",
@@ -147,15 +147,6 @@ window.IRRIGACAO_DATA = {
   ],
   "unidadesOrcamentarias": [
     {
-      "uoCod": "53204",
-      "uoLabel": "Departamento Nacional de Obras Contra as Secas - DNOCS",
-      "inicial": 3331685.0,
-      "atualizada": 2941302.0,
-      "empenhado": 2926083.49,
-      "liquidado": 1519606.08,
-      "pago": 1473362.23
-    },
-    {
       "uoCod": "53201",
       "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
       "inicial": 18574717.0,
@@ -172,6 +163,15 @@ window.IRRIGACAO_DATA = {
       "empenhado": 300000.0,
       "liquidado": 0.0,
       "pago": 0.0
+    },
+    {
+      "uoCod": "53204",
+      "uoLabel": "Departamento Nacional de Obras Contra as Secas - DNOCS",
+      "inicial": 3331685.0,
+      "atualizada": 2941302.0,
+      "empenhado": 2926083.49,
+      "liquidado": 1519606.08,
+      "pago": 1473362.23
     },
     {
       "uoCod": "53101",

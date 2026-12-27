@@ -4,18 +4,18 @@ window.IRRIGACAO_DATA = {
     "subfuncao": "607 - Irrigacao",
     "fonte": "SIOP / Dados Abertos do Orcamento Federal (SPARQL)",
     "endpoint": "https://www1.siop.planejamento.gov.br/sparql/",
-    "atualizadoEmIso": "2026-12-26T14:38:29-03:00",
-    "atualizadoEmBr": "26/12/2026 14:38:29",
+    "atualizadoEmIso": "2026-12-27T14:59:54-03:00",
+    "atualizadoEmBr": "27/12/2026 14:59:54",
     "totalRegistros": 29
   },
   "totais": {
-    "liquidado": 107207710.71,
-    "empenhado": 141364430.74,
-    "autografo": 86781384.0,
     "inicial": 56306998.0,
+    "atualizada": 164125725.0,
     "pago": 76992085.64,
     "ploa": 25560387.0,
-    "atualizada": 164125725.0
+    "autografo": 86781384.0,
+    "liquidado": 107207710.71,
+    "empenhado": 141364430.74
   },
   "adctArt42": {
     "norma": "Art. 42 do ADCT (CF/1988, redacao EC 89/2015 - vigente ate 05/10/2028)",
@@ -147,15 +147,6 @@ window.IRRIGACAO_DATA = {
   ],
   "unidadesOrcamentarias": [
     {
-      "uoCod": "53201",
-      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
-      "inicial": 18574717.0,
-      "atualizada": 114860321.0,
-      "empenhado": 109700062.04,
-      "liquidado": 98827394.23,
-      "pago": 68749363.66
-    },
-    {
       "uoCod": "53207",
       "uoLabel": "Superintendência do Desenvolvimento do Centro-Oeste - SUDECO",
       "inicial": 300000.0,
@@ -181,6 +172,15 @@ window.IRRIGACAO_DATA = {
       "empenhado": 28438285.21,
       "liquidado": 6860710.40,
       "pago": 6769359.75
+    },
+    {
+      "uoCod": "53201",
+      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
+      "inicial": 18574717.0,
+      "atualizada": 114860321.0,
+      "empenhado": 109700062.04,
+      "liquidado": 98827394.23,
+      "pago": 68749363.66
     }
   ],
   "itens": [

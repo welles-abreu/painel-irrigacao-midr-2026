@@ -4,18 +4,18 @@
     "subfuncao": "607 - Irrigacao",
     "fonte": "SIOP / Dados Abertos do Orcamento Federal (SPARQL)",
     "endpoint": "https://www1.siop.planejamento.gov.br/sparql/",
-    "atualizadoEmIso": "2026-12-30T20:24:09-03:00",
-    "atualizadoEmBr": "30/12/2026 20:24:09",
+    "atualizadoEmIso": "2026-12-31T16:46:51-03:00",
+    "atualizadoEmBr": "31/12/2026 16:46:51",
     "totalRegistros": 29
   },
   "totais": {
-    "liquidado": 111431328.23,
+    "pago": 77218419.07,
+    "ploa": 25560387.0,
     "inicial": 56306998.0,
     "autografo": 86781384.0,
-    "ploa": 25560387.0,
+    "liquidado": 113286536.62,
     "atualizada": 164125725.0,
-    "pago": 77214060.46,
-    "empenhado": 155892924.05
+    "empenhado": 157544158.97
   },
   "adctArt42": {
     "norma": "Art. 42 do ADCT (CF/1988, redacao EC 89/2015 - vigente ate 05/10/2028)",
@@ -68,37 +68,37 @@
     },
     "empenhado": {
       "base": "empenhado",
-      "totalGeral": 155892924.05,
-      "totalRegionalizado": 138651575.82,
+      "totalGeral": 157544158.97,
+      "totalRegionalizado": 140082758.53,
       "nordeste": {
-        "valor": 107554266.82,
+        "valor": 107499934.53,
         "minimoPct": 50.0,
-        "pctSobreTotalGeral": 68.99,
+        "pctSobreTotalGeral": 68.23,
         "atendeTotalGeral": true,
-        "diferencaValorTotalGeral": 29607804.80,
-        "pctSobreRegionalizado": 77.57,
+        "diferencaValorTotalGeral": 28727855.04,
+        "pctSobreRegionalizado": 76.74,
         "atendeRegionalizado": true
       },
       "centroOeste": {
-        "valor": 31097309.0,
+        "valor": 32582824.0,
         "minimoPct": 20.0,
-        "pctSobreTotalGeral": 19.95,
-        "atendeTotalGeral": false,
-        "diferencaValorTotalGeral": -81275.81,
-        "pctSobreRegionalizado": 22.43,
+        "pctSobreTotalGeral": 20.68,
+        "atendeTotalGeral": true,
+        "diferencaValorTotalGeral": 1073992.21,
+        "pctSobreRegionalizado": 23.26,
         "atendeRegionalizado": true
       }
     },
     "pago": {
       "base": "pago",
-      "totalGeral": 77214060.46,
-      "totalRegionalizado": 68945978.06,
+      "totalGeral": 77218419.07,
+      "totalRegionalizado": 68953345.83,
       "nordeste": {
-        "valor": 68303533.56,
+        "valor": 68310901.33,
         "minimoPct": 50.0,
         "pctSobreTotalGeral": 88.46,
         "atendeTotalGeral": true,
-        "diferencaValorTotalGeral": 29696503.33,
+        "diferencaValorTotalGeral": 29701691.80,
         "pctSobreRegionalizado": 99.07,
         "atendeRegionalizado": true
       },
@@ -107,7 +107,7 @@
         "minimoPct": 20.0,
         "pctSobreTotalGeral": 0.83,
         "atendeTotalGeral": false,
-        "diferencaValorTotalGeral": -14800367.59,
+        "diferencaValorTotalGeral": -14801239.31,
         "pctSobreRegionalizado": 0.93,
         "atendeRegionalizado": false
       }
@@ -120,8 +120,8 @@
       "autografo": 17356277.0,
       "inicial": 17356277.0,
       "atualizada": 32812824.0,
-      "empenhado": 31097309.0,
-      "liquidado": 4374185.69,
+      "empenhado": 32582824.0,
+      "liquidado": 4456117.59,
       "pago": 642444.50
     },
     {
@@ -130,9 +130,9 @@
       "autografo": 26034415.0,
       "inicial": 26034415.0,
       "atualizada": 23724578.0,
-      "empenhado": 17241348.23,
-      "liquidado": 8284985.71,
-      "pago": 8268082.40
+      "empenhado": 17461400.44,
+      "liquidado": 8365998.58,
+      "pago": 8265073.24
     },
     {
       "regiao": "Nordeste",
@@ -140,29 +140,29 @@
       "autografo": 43390692.0,
       "inicial": 12916306.0,
       "atualizada": 107588323.0,
-      "empenhado": 107554266.82,
-      "liquidado": 98772156.83,
-      "pago": 68303533.56
+      "empenhado": 107499934.53,
+      "liquidado": 100464420.45,
+      "pago": 68310901.33
     }
   ],
   "unidadesOrcamentarias": [
-    {
-      "uoCod": "53101",
-      "uoLabel": "Ministério da Integração e do Desenvolvimento Regional - Administração Direta",
-      "inicial": 34100596.0,
-      "atualizada": 46024102.0,
-      "empenhado": 39989934.87,
-      "liquidado": 10573854.00,
-      "pago": 6860710.40
-    },
     {
       "uoCod": "53201",
       "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
       "inicial": 18574717.0,
       "atualizada": 114860321.0,
-      "empenhado": 112706125.43,
-      "liquidado": 99337868.15,
-      "pago": 68879987.83
+      "empenhado": 112816954.76,
+      "liquidado": 101175782.00,
+      "pago": 68893202.02
+    },
+    {
+      "uoCod": "53101",
+      "uoLabel": "Ministério da Integração e do Desenvolvimento Regional - Administração Direta",
+      "inicial": 34100596.0,
+      "atualizada": 46024102.0,
+      "empenhado": 41485903.60,
+      "liquidado": 10573854.00,
+      "pago": 6851854.82
     },
     {
       "uoCod": "53207",
@@ -178,8 +178,8 @@
       "uoLabel": "Departamento Nacional de Obras Contra as Secas - DNOCS",
       "inicial": 3331685.0,
       "atualizada": 2941302.0,
-      "empenhado": 2896863.75,
-      "liquidado": 1519606.08,
+      "empenhado": 2941300.61,
+      "liquidado": 1536900.62,
       "pago": 1473362.23
     }
   ],
@@ -202,8 +202,8 @@
       "inicial": 8562830.0,
       "atualizada": 103183145.0,
       "empenhado": 103183145.0,
-      "liquidado": 98105139.55,
-      "pago": 67685050.67
+      "liquidado": 99803154.99,
+      "pago": 67692418.44
     },
     {
       "uoCod": "53101",
@@ -222,7 +222,7 @@
       "autografo": 12827366.0,
       "inicial": 12827366.0,
       "atualizada": 21712976.0,
-      "empenhado": 20227461.0,
+      "empenhado": 21712976.0,
       "liquidado": 1220660.0,
       "pago": 508000.0
     },
@@ -285,7 +285,7 @@
       "autografo": 18973230.0,
       "inicial": 18973230.0,
       "atualizada": 4881261.0,
-      "empenhado": 2805675.68,
+      "empenhado": 2816129.41,
       "liquidado": 980961.95,
       "pago": 980961.95
     },
@@ -328,7 +328,7 @@
       "inicial": 2370899.0,
       "atualizada": 2370899.0,
       "empenhado": 2370899.0,
-      "liquidado": 121210.85,
+      "liquidado": 198986.23,
       "pago": 102613.26
     },
     {
@@ -349,7 +349,7 @@
       "inicial": 1858012.0,
       "atualizada": 2111070.0,
       "empenhado": 2111070.0,
-      "liquidado": 31831.24,
+      "liquidado": 35987.76,
       "pago": 31831.24
     },
     {
@@ -369,7 +369,7 @@
       "autografo": 2482976.0,
       "inicial": 2482976.0,
       "atualizada": 1482976.0,
-      "empenhado": 762941.66,
+      "empenhado": 865085.92,
       "liquidado": 425002.94,
       "pago": 414749.84
     },
@@ -390,7 +390,7 @@
       "autografo": 0.0,
       "inicial": 0.0,
       "atualizada": 1400000.0,
-      "empenhado": 0.0,
+      "empenhado": 63000.0,
       "liquidado": 0.0,
       "pago": 0.0
     },
@@ -432,8 +432,8 @@
       "autografo": 1008209.0,
       "inicial": 1008209.0,
       "atualizada": 1260261.0,
-      "empenhado": 1215824.14,
-      "liquidado": 1140614.07,
+      "empenhado": 1260261.0,
+      "liquidado": 1163660.43,
       "pago": 1140614.07
     },
     {
@@ -495,7 +495,7 @@
       "autografo": 1000000.0,
       "inicial": 1000000.0,
       "atualizada": 1000000.0,
-      "empenhado": 981773.98,
+      "empenhado": 1000000.0,
       "liquidado": 147742.42,
       "pago": 147742.42
     },
@@ -518,7 +518,7 @@
       "atualizada": 940000.0,
       "empenhado": 940000.0,
       "liquidado": 336357.15,
-      "pago": 336357.15
+      "pago": 327501.57
     },
     {
       "uoCod": "53201",
@@ -537,9 +537,9 @@
       "autografo": 500000.0,
       "inicial": 500000.0,
       "atualizada": 500000.0,
-      "empenhado": 499894.55,
-      "liquidado": 196930.61,
-      "pago": 190951.17
+      "empenhado": 499911.91,
+      "liquidado": 254897.12,
+      "pago": 196797.59
     },
     {
       "uoCod": "53201",
@@ -558,7 +558,7 @@
       "autografo": 500000.0,
       "inicial": 500000.0,
       "atualizada": 500000.0,
-      "empenhado": 484170.24,
+      "empenhado": 499906.93,
       "liquidado": 161038.51,
       "pago": 161038.51
     },
@@ -601,7 +601,7 @@
       "inicial": 300000.0,
       "atualizada": 300000.0,
       "empenhado": 299999.6,
-      "liquidado": 299990.0,
+      "liquidado": 294238.18,
       "pago": 253746.15
     },
     {
@@ -651,6 +651,27 @@
       "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
       "progCod": "2321",
       "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
+      "acCod": "1692",
+      "acLabel": "Implantação do Projeto Público de Irrigação Salitre com 25.323 ha no Estado da Bahia",
+      "stCod": "0029",
+      "stLabel": "No Estado da Bahia",
+      "regiao": "Nordeste",
+      "gndCod": "4",
+      "gndLabel": "Investimentos",
+      "rpCod": "2",
+      "ploa": 100000.0,
+      "autografo": 100000.0,
+      "inicial": 100000.0,
+      "atualizada": 100000.0,
+      "empenhado": 11705.0,
+      "liquidado": 0.0,
+      "pago": 0.0
+    },
+    {
+      "uoCod": "53201",
+      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
+      "progCod": "2321",
+      "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
       "acCod": "140C",
       "acLabel": "Implantação dos Projetos Públicos de Irrigação do Canal do Sertão Alagoano com 13.579 ha no Estado de Alagoas",
       "stCod": "0027",
@@ -666,27 +687,6 @@
       "empenhado": 100000.0,
       "liquidado": 3839.72,
       "pago": 3839.72
-    },
-    {
-      "uoCod": "53201",
-      "uoLabel": "Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF",
-      "progCod": "2321",
-      "progLabel": "Recursos Hídricos: Água em Quantidade e Qualidade para sempre",
-      "acCod": "1692",
-      "acLabel": "Implantação do Projeto Público de Irrigação Salitre com 25.323 ha no Estado da Bahia",
-      "stCod": "0029",
-      "stLabel": "No Estado da Bahia",
-      "regiao": "Nordeste",
-      "gndCod": "4",
-      "gndLabel": "Investimentos",
-      "rpCod": "2",
-      "ploa": 100000.0,
-      "autografo": 100000.0,
-      "inicial": 100000.0,
-      "atualizada": 100000.0,
-      "empenhado": 100000.0,
-      "liquidado": 0.0,
-      "pago": 0.0
     },
     {
       "uoCod": "53204",
